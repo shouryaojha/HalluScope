@@ -1,0 +1,4829 @@
+{
+ "archive": "Research Project-20261203T160040Z-1-001.zip",
+ "archive_sha256": "a90d7dc37a6153c877ec44554874508ecd0f92538d0072b0077ded33a9ebf715",
+ "archive_file_count": 166,
+ "crc_and_full_byte_matches": 166,
+ "paper": {
+  "path": "R_Paper_Version1.pdf",
+  "bytes": 616539,
+  "sha256": "533e6e1f1cfe869396555dd41c7c08cfb00f463bd859ad6f62f91facd6b1acef",
+  "pages": 6,
+  "first_heading": "1 Pre-Completion Hallucination Detection from Hidden States of Small Language Models: How Early, and How Far Does It Transfer? Department of"
+ },
+ "files": [
+  {
+   "path": "Execution_Plan.pdf",
+   "bytes": 45627,
+   "sha256": "495d017513e6d8a714e3d2fcf35149b9e091d1bbd5c07d91d1a5e910b136079a",
+   "pages": 20,
+   "first_heading": "PRE-COMPLETION HALLUCINATION DETECTION via Internal Activation Probing — Project Overview, Version 2 Four-person execution plan | Zero paid ",
+   "archive_crc32": "5e88e84d"
+  },
+  {
+   "path": "Shourya Garg/Hallucination_Detection-main/Notebooks/Model_Finalisation.ipynb",
+   "bytes": 30925,
+   "sha256": "7441cf191d95a3f297c6aed8e0d68a05674e4b2f3b5a273bcb33bacf2b7d6acf",
+   "cells": 4,
+   "code_cells": 3,
+   "saved_outputs": 3,
+   "code_sha256": "53a16c50b2de6987584c0d98763b205de1766951510be15cc7d19caf609b665b",
+   "saved_error_types": [],
+   "defined_functions": [],
+   "topics": [
+    "Qwen2.5 base",
+    "hidden states"
+   ],
+   "archive_crc32": "2f642c84"
+  },
+  {
+   "path": "Shourya Garg/Hallucination_Detection-main/Readme.md",
+   "bytes": 26,
+   "sha256": "893c2b027ca2e6c51e58a6d3060fd15492b471a4495aaa191d7630b14637dbe5",
+   "lines": 1,
+   "headings": [
+    "Hallucination Detection"
+   ],
+   "archive_crc32": "43b4cefc"
+  },
+  {
+   "path": "Shourya Garg/Hallucination_Detection-main/specs/Glossary.md",
+   "bytes": 1034,
+   "sha256": "57df1f07b01f77c94e9bf1b0a28e729c9e67340b21ba6abca4df4a151724126c",
+   "lines": 22,
+   "headings": [
+    "Glossary — Terms used in Spec v1"
+   ],
+   "archive_crc32": "4eb9c152"
+  },
+  {
+   "path": "Shourya Garg/Hallucination_Detection-main/specs/spec_v1.md",
+   "bytes": 4321,
+   "sha256": "ade2505cf942bcaa6e02ff9e90cb3f3111e93ab776fca272df1d212a9855167c",
+   "lines": 110,
+   "headings": [
+    "Spec v1 — Core Methodology",
+    "0. Context (plain-language summary)",
+    "1. Earliest-Reliable-Detection Metric",
+    "2. Train / Validation / Test Split Strategy",
+    "3. Labelling Rule",
+    "4. Base Models (finalised)"
+   ],
+   "archive_crc32": "3f739b1e"
+  },
+  {
+   "path": "Shourya Garg/Hallucination_Detection-main/specs/spec_v2.md",
+   "bytes": 4651,
+   "sha256": "52bf1f311510ae85d0bbc84d9b405f19306c68adeaed3432ef330f7a27b5e163",
+   "lines": 68,
+   "headings": [
+    "Spec v2 — Activation Extraction Interface & GO/NO-GO Protocol",
+    "0. Context from Person 2's Week 1 findings",
+    "1. Activation-Extraction Schema",
+    "2. GO/NO-GO Benchmark Protocol (Week 3)",
+    "3. Pre-registered NO-GO Fallback",
+    "4. Activation-Cache Storage Estimate",
+    "5. Dependencies"
+   ],
+   "archive_crc32": "adab44b6"
+  },
+  {
+   "path": "Shourya Garg/Model_Finalisation.ipynb",
+   "bytes": 164405,
+   "sha256": "47b6f024f00adcbc10e4ec8160d681cb6ac0ddf0a5699ed0106e7be877b08000",
+   "cells": 2,
+   "code_cells": 2,
+   "saved_outputs": 26,
+   "code_sha256": "c6c7904d9daa641939470370564242875bce52307ae06f32bf49cf6d436c64cf",
+   "saved_error_types": [],
+   "defined_functions": [],
+   "topics": [
+    "Qwen2.5 base",
+    "hidden states"
+   ],
+   "archive_crc32": "0e2fa0f0"
+  },
+  {
+   "path": "Shourya Garg/The Geometry of Truth.pdf",
+   "bytes": 5534697,
+   "sha256": "9d64b7633b07e7b9ba462ad5c405150d1fb7e834e3a7feedfc7f6ee196b83a6c",
+   "pages": 22,
+   "first_heading": "Published as a conference paper at COLM 2024 The Geometry of T ruth: Emergent Linear Structure in LLM Representations of T rue/False Dataset",
+   "archive_crc32": "6887fe8c"
+  },
+  {
+   "path": "Shourya Garg/Untitled",
+   "bytes": 306,
+   "sha256": "9b7fab2ab0076889fe6d66360c8880dbde0d3d05924dfb7ce828775da6a62173",
+   "cells": 1,
+   "code_cells": 1,
+   "saved_outputs": 0,
+   "code_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "saved_error_types": [],
+   "defined_functions": [],
+   "topics": [],
+   "archive_crc32": "bce608f5"
+  },
+  {
+   "path": "Shourya Garg/Week 3/activation_manifest_gonogo_qwen_halueval.csv",
+   "bytes": 168172,
+   "sha256": "4f0e06c25b338fb2544e06edb4924a9fda08f054525d247073dc0db7982bc2d1",
+   "rows": 1000,
+   "columns": [
+    "example_id",
+    "dataset_name",
+    "model_name",
+    "split",
+    "label",
+    "source",
+    "n_tokens",
+    "layers_cached"
+   ],
+   "levels": {
+    "dataset_name": [
+     "halueval"
+    ],
+    "model_name": [
+     "qwen2.5-1.5b"
+    ],
+    "label": [
+     "0",
+     "1"
+    ],
+    "split": [
+     "test",
+     "train",
+     "val"
+    ],
+    "source": [
+     "teacher_forced"
+    ]
+   },
+   "archive_crc32": "7407992e"
+  },
+  {
+   "path": "Shourya Garg/Week 3/labeled_dataset_v1.csv",
+   "bytes": 4461216,
+   "sha256": "a4ebf7add1d6469948592bac5f1272a96a9b2e9dd9911378e90cbb64d8ca2588",
+   "rows": 13762,
+   "columns": [
+    "example_id",
+    "dataset_name",
+    "question",
+    "answer",
+    "label",
+    "split",
+    "source",
+    "label_method"
+   ],
+   "levels": {
+    "dataset_name": [
+     "halueval",
+     "simpleqa",
+     "truthfulqa"
+    ],
+    "label": [
+     "0",
+     "1"
+    ],
+    "split": [
+     "test",
+     "train",
+     "val"
+    ],
+    "source": [
+     "generated",
+     "teacher_forced"
+    ]
+   },
+   "archive_crc32": "e01b13bc"
+  },
+  {
+   "path": "Shourya Garg/Week 3/week3_full_pipeline.ipynb",
+   "bytes": 90098,
+   "sha256": "77f66076f0a7c9526871ab5d7aa3cf3638a728ebab4a5706aadf6fb46f1c4623",
+   "cells": 17,
+   "code_cells": 11,
+   "saved_outputs": 17,
+   "code_sha256": "1dd1b05ee3f5582b19be33b03373da65b9324619e235ab927bc70420c8e2d426",
+   "saved_error_types": [],
+   "defined_functions": [
+    "estimate_storage",
+    "extract_example",
+    "load_pooled",
+    "mass_mean_auroc",
+    "norm",
+    "run_extraction"
+   ],
+   "topics": [
+    "linear probe",
+    "mass mean",
+    "teacher forcing",
+    "model generation",
+    "Qwen2.5 base",
+    "HaluEval",
+    "hidden states",
+    "entropy"
+   ],
+   "archive_crc32": "d21f6c3e"
+  },
+  {
+   "path": "Shourya Garg/Week 3/week3_summary.pdf",
+   "bytes": 2842,
+   "sha256": "96f6f06ec53cd95bdcaa9f1aaf073c09056e58bb2438878821f982524fd784a4",
+   "pages": 1,
+   "first_heading": "Week 3 Summary - Person 1 (Core Methodology) What we did  Took the cleaned labeled dataset from Person 2 (13,762 question-answer rows, labe",
+   "archive_crc32": "d313f406"
+  },
+  {
+   "path": "Shourya Garg/Week 4/full_extraction (1).ipynb",
+   "bytes": 259556,
+   "sha256": "bca404ac00e87ae6b33e1e5e7ab5a937dcf432e8fe9f2a346c3126f13f9fa5a3",
+   "cells": 27,
+   "code_cells": 20,
+   "saved_outputs": 43,
+   "code_sha256": "50e8686405925cf51402d5e91cc36cbdf48dca2b9621e882275c5e6262c89e18",
+   "saved_error_types": [
+    "MessageError"
+   ],
+   "defined_functions": [
+    "best_layer",
+    "boundary_mismatches",
+    "build_outputs",
+    "calculate_metrics",
+    "extract_one",
+    "fit_mass_mean",
+    "fit_mlp",
+    "oversample",
+    "paired_boot",
+    "run_model",
+    "seed_avg_scores",
+    "select_train_subset",
+    "sub",
+    "zs"
+   ],
+   "topics": [
+    "logistic regression",
+    "linear probe",
+    "mass mean",
+    "MLP",
+    "prefix",
+    "bootstrap",
+    "standard scaler",
+    "Qwen2.5 base",
+    "HaluEval",
+    "TruthfulQA",
+    "SimpleQA",
+    "hidden states",
+    "cross validation",
+    "entropy"
+   ],
+   "archive_crc32": "226daea3"
+  },
+  {
+   "path": "Shourya Garg/Week 4/project_architecture.pdf",
+   "bytes": 584348,
+   "sha256": "c0b0c83c72b02f66029a7376edf56c644d6ccbf5345e2038b24774d09e15a1cd",
+   "pages": 1,
+   "first_heading": "Pre-Completion Hallucination Detection: System Architecture Workflow and implementation status as of 14 Oct 2026 Person Role Owns in this ar",
+   "archive_crc32": "7d43b140"
+  },
+  {
+   "path": "Shourya Garg/Week 4/seed_protocol.md",
+   "bytes": 3830,
+   "sha256": "dfb71597becdd02c52e76cb495e7b41c0a7a6edb7f4aaa3af60304adbaf2cf3f",
+   "lines": 67,
+   "headings": [
+    "Seed Protocol (Week 4, Person 1)",
+    "1. What is a seed? (in very simple words)",
+    "2. Why does our project need seeds?",
+    "3. The rule",
+    "4. What exactly does a seed change in our project?",
+    "5. What does NOT change between seeds",
+    "6. Other rules that go with it",
+    "7. How to use it in code",
+    "my_probe_fn(train_idx, seed) trains a probe and returns its test AUROC"
+   ],
+   "archive_crc32": "d00428df"
+  },
+  {
+   "path": "Shourya Garg/Week 4/seed_protocol.py",
+   "bytes": 1296,
+   "sha256": "d2675ee76a5555d4e2e18944fea10858e98b3b209abaa61d2961705b6d59d341",
+   "defined_functions": [
+    "fmt",
+    "run_seeds",
+    "set_seed",
+    "train_subsample"
+   ],
+   "topics": [],
+   "archive_crc32": "3cc8e26f"
+  },
+  {
+   "path": "Shourya Garg/Week 4/significance_protocol.md",
+   "bytes": 2856,
+   "sha256": "776a6be2f3ab0f42277225bf7621f2a10d7e77ec00ccbd5160d8df138b081340",
+   "lines": 48,
+   "headings": [
+    "Significance Test Protocol (Week 4, Person 1)",
+    "1. The problem this solves (simple words)",
+    "2. The test we use: paired bootstrap",
+    "3. The rule (decides if a difference is real)",
+    "4. What we compare",
+    "5. Fixed settings (nobody changes these)",
+    "6. Important warning"
+   ],
+   "archive_crc32": "3b85c986"
+  },
+  {
+   "path": "Shourya Garg/Week 4/task2_probes.ipynb",
+   "bytes": 7005,
+   "sha256": "51604d44a0fc3794539e5ec2cacd049dd98e9f4b4107a88f33815080b5a81f24",
+   "cells": 6,
+   "code_cells": 5,
+   "saved_outputs": 0,
+   "code_sha256": "033b0f5a9dc960b96e8738489b5562e4b40f654b19d5178b916c5f778896c6c0",
+   "saved_error_types": [],
+   "defined_functions": [
+    "sub"
+   ],
+   "topics": [
+    "logistic regression",
+    "linear probe",
+    "mass mean",
+    "standard scaler",
+    "HaluEval",
+    "TruthfulQA",
+    "SimpleQA"
+   ],
+   "archive_crc32": "d3877473"
+  },
+  {
+   "path": "Shourya Garg/Week 4/task4_significance.py",
+   "bytes": 4333,
+   "sha256": "461d74f6ed7613b4e45692c0380d6cc2ae301c13c23186a3e399cc9a022e393f",
+   "defined_functions": [
+    "best_layer",
+    "paired_boot",
+    "seed_avg_scores",
+    "sub"
+   ],
+   "topics": [
+    "logistic regression",
+    "linear probe",
+    "mass mean",
+    "standard scaler",
+    "HaluEval",
+    "TruthfulQA",
+    "SimpleQA",
+    "entropy"
+   ],
+   "archive_crc32": "6f79f3d8"
+  },
+  {
+   "path": "Shourya Garg/Week 5/Week5_Probe_Results-20261018T074415Z-1-001.zip",
+   "bytes": 264082,
+   "sha256": "f85e1c834c17da57c107920eca73041a41f66a51b1c4bd95566e7a6221a142b1",
+   "members": [
+    {
+     "path": "Week5_Probe_Results/week5_best_layer_results.csv",
+     "bytes": 832,
+     "sha256": "3555b6fcc9d5f8765513b2d895b8246753d424178e67703a7f54086fa5468351",
+     "rows": 12,
+     "columns": [
+      "model",
+      "dataset",
+      "probe",
+      "layer",
+      "val_accuracy_mean",
+      "val_auroc_mean",
+      "test_accuracy_mean",
+      "test_auroc_mean"
+     ],
+     "levels": {
+      "dataset": [
+       "halueval",
+       "simpleqa",
+       "truthfulqa"
+      ],
+      "model": [
+       "llama-3.2-3b",
+       "qwen2.5-1.5b"
+      ],
+      "probe": [
+       "logreg",
+       "mass_mean"
+      ],
+      "layer": [
+       "12",
+       "16",
+       "24",
+       "8"
+      ]
+     }
+    },
+    {
+     "path": "Week5_Probe_Results/week5_seed_results.csv",
+     "bytes": 60096,
+     "sha256": "f4f20a48ec4e9960161d95b71a00bcdcbeb9d8624f8bf82ee7fd1a6502c34f38",
+     "rows": 480,
+     "columns": [
+      "model",
+      "dataset",
+      "probe",
+      "layer",
+      "seed",
+      "train_examples_used",
+      "val_n",
+      "test_n",
+      "val_accuracy",
+      "val_auroc",
+      "test_accuracy",
+      "test_auroc"
+     ],
+     "levels": {
+      "dataset": [
+       "halueval",
+       "simpleqa",
+       "truthfulqa"
+      ],
+      "model": [
+       "llama-3.2-3b",
+       "qwen2.5-1.5b"
+      ],
+      "probe": [
+       "logreg",
+       "mass_mean"
+      ],
+      "layer": [
+       "0",
+       "12",
+       "16",
+       "20",
+       "24",
+       "28",
+       "4",
+       "8"
+      ]
+     }
+    },
+    {
+     "path": "Week5_Probe_Results/week5_accuracy_auroc_summary.csv",
+     "bytes": 18674,
+     "sha256": "1064ffa947c0c0f94557095a77c2c755c2e12db836c31e7b7736afbc3fb1e40d",
+     "rows": 96,
+     "columns": [
+      "model",
+      "dataset",
+      "probe",
+      "layer",
+      "val_accuracy_mean",
+      "val_accuracy_std",
+      "val_auroc_mean",
+      "val_auroc_std",
+      "test_accuracy_mean",
+      "test_accuracy_std",
+      "test_auroc_mean",
+      "test_auroc_std"
+     ],
+     "levels": {
+      "dataset": [
+       "halueval",
+       "simpleqa",
+       "truthfulqa"
+      ],
+      "model": [
+       "llama-3.2-3b",
+       "qwen2.5-1.5b"
+      ],
+      "probe": [
+       "logreg",
+       "mass_mean"
+      ],
+      "layer": [
+       "0",
+       "12",
+       "16",
+       "20",
+       "24",
+       "28",
+       "4",
+       "8"
+      ]
+     }
+    },
+    {
+     "path": "Week5_Probe_Results/task2_per_seed.csv",
+     "bytes": 35812,
+     "sha256": "054c66e98688f3a679be90788c65a3200d7a86f7ddfb70dcc835be053045fdbf",
+     "rows": 480,
+     "columns": [
+      "model",
+      "dataset",
+      "probe",
+      "layer",
+      "seed",
+      "val_auroc",
+      "test_auroc"
+     ],
+     "levels": {
+      "dataset": [
+       "halueval",
+       "simpleqa",
+       "truthfulqa"
+      ],
+      "model": [
+       "llama-3.2-3b",
+       "qwen2.5-1.5b"
+      ],
+      "probe": [
+       "logreg",
+       "mass_mean"
+      ],
+      "layer": [
+       "0",
+       "12",
+       "16",
+       "20",
+       "24",
+       "28",
+       "4",
+       "8"
+      ]
+     }
+    },
+    {
+     "path": "Week5_Probe_Results/week5_layer_table.csv",
+     "bytes": 8792,
+     "sha256": "5b0fc772b5179c9f3bcd2cf0538011c20bdc2248907773d6b3c1b9d4bac59130",
+     "rows": 96,
+     "columns": [
+      "model",
+      "dataset",
+      "probe",
+      "layer",
+      "val_mean",
+      "test_mean",
+      "test_std"
+     ],
+     "levels": {
+      "dataset": [
+       "halueval",
+       "simpleqa",
+       "truthfulqa"
+      ],
+      "model": [
+       "llama-3.2-3b",
+       "qwen2.5-1.5b"
+      ],
+      "probe": [
+       "logreg_cv",
+       "mlp"
+      ],
+      "layer": [
+       "0",
+       "12",
+       "16",
+       "20",
+       "24",
+       "28",
+       "4",
+       "8"
+      ]
+     }
+    },
+    {
+     "path": "Week5_Probe_Results/week5_mlp_vs_logreg.csv",
+     "bytes": 1566,
+     "sha256": "c1577fa7fea3ac6b6bfa1b049c1969ebc4087817e6b099cd0c200adfd5534d12",
+     "rows": 23,
+     "columns": [
+      "model",
+      "dataset",
+      "layer",
+      "mlp",
+      "logreg_cv",
+      "diff",
+      "ci95",
+      "significant"
+     ],
+     "levels": {
+      "dataset": [
+       "halueval",
+       "simpleqa",
+       "truthfulqa"
+      ],
+      "model": [
+       "llama-3.2-3b",
+       "qwen2.5-1.5b"
+      ],
+      "layer": [
+       "0",
+       "12",
+       "16",
+       "20",
+       "4",
+       "8"
+      ]
+     }
+    },
+    {
+     "path": "Week5_Probe_Results/task2_headline.csv",
+     "bytes": 919,
+     "sha256": "dc9ed0cdd963a43340a8dc3a0bcd8284d7dceb71f6593aac95b2253a6fa21721",
+     "rows": 12,
+     "columns": [
+      "model",
+      "dataset",
+      "probe",
+      "layer",
+      "val_mean",
+      "test_auroc",
+      "length_only_test_auroc",
+      "test_pos",
+      "test_neg"
+     ],
+     "levels": {
+      "dataset": [
+       "halueval",
+       "simpleqa",
+       "truthfulqa"
+      ],
+      "model": [
+       "llama-3.2-3b",
+       "qwen2.5-1.5b"
+      ],
+      "probe": [
+       "logreg",
+       "mass_mean"
+      ],
+      "layer": [
+       "12",
+       "16",
+       "24",
+       "8"
+      ]
+     }
+    },
+    {
+     "path": "Week5_Probe_Results/task2_layer_table.csv",
+     "bytes": 8945,
+     "sha256": "435195d716998ac4f58d685d2c99367f94927f4b95b84b5cc2d399d174ca2f9b",
+     "rows": 96,
+     "columns": [
+      "model",
+      "dataset",
+      "probe",
+      "layer",
+      "val_mean",
+      "test_mean",
+      "test_std"
+     ],
+     "levels": {
+      "dataset": [
+       "halueval",
+       "simpleqa",
+       "truthfulqa"
+      ],
+      "model": [
+       "llama-3.2-3b",
+       "qwen2.5-1.5b"
+      ],
+      "probe": [
+       "logreg",
+       "mass_mean"
+      ],
+      "layer": [
+       "0",
+       "12",
+       "16",
+       "20",
+       "24",
+       "28",
+       "4",
+       "8"
+      ]
+     }
+    },
+    {
+     "path": "Week5_Probe_Results/week5_per_seed.csv",
+     "bytes": 36854,
+     "sha256": "fe96ade01b641716bd7c576ff760864cbe61bd1c334ccc32f70a0406d1e2ae5c",
+     "rows": 480,
+     "columns": [
+      "model",
+      "dataset",
+      "probe",
+      "layer",
+      "seed",
+      "C",
+      "val_auroc",
+      "test_auroc"
+     ],
+     "levels": {
+      "dataset": [
+       "halueval",
+       "simpleqa",
+       "truthfulqa"
+      ],
+      "model": [
+       "llama-3.2-3b",
+       "qwen2.5-1.5b"
+      ],
+      "probe": [
+       "logreg_cv",
+       "mlp"
+      ],
+      "layer": [
+       "0",
+       "12",
+       "16",
+       "20",
+       "24",
+       "28",
+       "4",
+       "8"
+      ]
+     }
+    },
+    {
+     "path": "Week5_Probe_Results/Week5_Accuracy_AUROC_Results.xlsx",
+     "bytes": 52022,
+     "sha256": "82f1c00655bb9cc0e705f7fc397c6949322e1a8ae297454d64942d03a20ba0a1",
+     "sheets": [
+      {
+       "name": "All_Layers",
+       "populated_rows": 97,
+       "columns": 12
+      },
+      {
+       "name": "Best_Layer_Validation",
+       "populated_rows": 13,
+       "columns": 8
+      },
+      {
+       "name": "Seed_Results",
+       "populated_rows": 481,
+       "columns": 12
+      }
+     ]
+    },
+    {
+     "path": "Week5_Probe_Results/manifest_llama-3.2-3b.csv",
+     "bytes": 1548254,
+     "sha256": "abd59482e00c9e51c476ff83392b54195e07e0581ade889686077e2832f4b41e",
+     "rows": 13762,
+     "columns": [
+      "example_id",
+      "model_name",
+      "n_tokens",
+      "n_tokens_saved",
+      "answer_truncated",
+      "layers_cached",
+      "shard",
+      "dataset_name",
+      "split",
+      "label",
+      "source"
+     ],
+     "levels": {
+      "dataset_name": [
+       "halueval",
+       "simpleqa",
+       "truthfulqa"
+      ],
+      "model_name": [
+       "llama-3.2-3b"
+      ],
+      "label": [
+       "0",
+       "1"
+      ],
+      "split": [
+       "test",
+       "train",
+       "val"
+      ],
+      "source": [
+       "generated",
+       "teacher_forced"
+      ]
+     }
+    },
+    {
+     "path": "Week5_Probe_Results/manifest_qwen2.5-1.5b.csv",
+     "bytes": 1549460,
+     "sha256": "a3e0cbdd2f2c4b6f7247ffa28a420db8805018c7b4907fde52f48194d1eac678",
+     "rows": 13762,
+     "columns": [
+      "example_id",
+      "model_name",
+      "n_tokens",
+      "n_tokens_saved",
+      "answer_truncated",
+      "layers_cached",
+      "shard",
+      "dataset_name",
+      "split",
+      "label",
+      "source"
+     ],
+     "levels": {
+      "dataset_name": [
+       "halueval",
+       "simpleqa",
+       "truthfulqa"
+      ],
+      "model_name": [
+       "qwen2.5-1.5b"
+      ],
+      "label": [
+       "0",
+       "1"
+      ],
+      "split": [
+       "test",
+       "train",
+       "val"
+      ],
+      "source": [
+       "generated",
+       "teacher_forced"
+      ]
+     }
+    }
+   ],
+   "archive_crc32": "f59e768d"
+  },
+  {
+   "path": "Shourya Garg/Week 5/full_extraction_clean.ipynb",
+   "bytes": 111512,
+   "sha256": "cebad22e24be9e7f8711e318a39b88cd1ab463afead740ebe0f4e750e6ddd11c",
+   "cells": 64,
+   "code_cells": 50,
+   "saved_outputs": 14,
+   "code_sha256": "533105a1cb9b195569107270c3cb2ef45be1c6046843864d83798827c214e82d",
+   "saved_error_types": [
+    "AssertionError",
+    "NameError"
+   ],
+   "defined_functions": [
+    "best_layer",
+    "boundary_mismatches",
+    "build_outputs",
+    "calculate_metrics",
+    "extract_one",
+    "fit_and_score",
+    "fit_mass_mean",
+    "fit_mlp",
+    "get_split_indices",
+    "inspect_halueval_shards",
+    "make_probe",
+    "oversample",
+    "paired_boot",
+    "prefix_order",
+    "run_model",
+    "safe_auc",
+    "seed_avg_scores",
+    "select_train_subset",
+    "sub",
+    "validate_model_files",
+    "zs"
+   ],
+   "topics": [
+    "logistic regression",
+    "linear probe",
+    "mass mean",
+    "MLP",
+    "prefix",
+    "bootstrap",
+    "standard scaler",
+    "Qwen2.5 base",
+    "HaluEval",
+    "TruthfulQA",
+    "SimpleQA",
+    "hidden states",
+    "cross validation",
+    "entropy"
+   ],
+   "archive_crc32": "fee3127a"
+  },
+  {
+   "path": "Shourya Garg/Week 5/sweep_design.md",
+   "bytes": 3326,
+   "sha256": "532aecc249ebef634e99641f2cc52cd8820f057e2ec99856f3f90670d3a1a722",
+   "lines": 43,
+   "headings": [
+    "Sweep Design (Week 5, Person 1) - for Person 3 to run",
+    "1. What question does the sweep answer?",
+    "2. What we vary (the three \"knobs\")",
+    "3. Why only HaluEval?",
+    "4. Why layer 0 is inside the sweep (the \"words only\" control)",
+    "5. Fixed rules (same as the earlier protocols)",
+    "6. What you get at the end",
+    "7. How to run",
+    "8. Known limits"
+   ],
+   "archive_crc32": "51d3f9aa"
+  },
+  {
+   "path": "Shourya Garg/Week 6/full_extraction_clean.ipynb",
+   "bytes": 40632,
+   "sha256": "409dcc0a594dbf5c20fec39c7b57ba3c30f0c7dc7df12538e851512da12b240b",
+   "cells": 31,
+   "code_cells": 18,
+   "saved_outputs": 0,
+   "code_sha256": "3779252ee7b8142d7eb452a3ec07591ad4af20905d6f7f373ecc9944c804b95c",
+   "saved_error_types": [],
+   "defined_functions": [
+    "best_layer",
+    "boundary_mismatches",
+    "build_outputs",
+    "calculate_metrics",
+    "extract_one",
+    "fit_mass_mean",
+    "fit_mlp",
+    "oversample",
+    "paired_boot",
+    "run_model",
+    "seed_avg_scores",
+    "select_train_subset",
+    "sub",
+    "zs"
+   ],
+   "topics": [
+    "logistic regression",
+    "linear probe",
+    "mass mean",
+    "MLP",
+    "prefix",
+    "bootstrap",
+    "standard scaler",
+    "Qwen2.5 base",
+    "HaluEval",
+    "TruthfulQA",
+    "SimpleQA",
+    "hidden states",
+    "cross validation",
+    "entropy"
+   ],
+   "archive_crc32": "a769b6b7"
+  },
+  {
+   "path": "Shourya Garg/Week 6/generalisation_design.md",
+   "bytes": 3305,
+   "sha256": "22b6202af1f9b5f20c009cf7366a699ed483ab27744be55b5405895fe4e1b5ba",
+   "lines": 41,
+   "headings": [
+    "Cross-Dataset Generalisation Matrix: Design (Week 6, Person 1)",
+    "1. What question does it answer?",
+    "2. What we do",
+    "3. How to read the result",
+    "4. Controls that are built in",
+    "5. Warnings to keep in mind",
+    "6. What you get at the end",
+    "7. How to run"
+   ],
+   "archive_crc32": "7a2fb2a9"
+  },
+  {
+   "path": "Shourya Garg/Week 6/generalisation_matrix.ipynb",
+   "bytes": 12152,
+   "sha256": "477bc7e2981cf09749383896924372374a6a5ad0a1ba2ca9ac2fe44bb9125498",
+   "cells": 9,
+   "code_cells": 5,
+   "saved_outputs": 0,
+   "code_sha256": "f77697267ddee9128b2e757a9ff0dfddd5e2266f1604cef19b8445f46aa6f51a",
+   "saved_error_types": [],
+   "defined_functions": [
+    "boot_one",
+    "boot_pair",
+    "sub",
+    "zs"
+   ],
+   "topics": [
+    "logistic regression",
+    "linear probe",
+    "mass mean",
+    "bootstrap",
+    "standard scaler",
+    "HaluEval",
+    "TruthfulQA",
+    "SimpleQA",
+    "transfer"
+   ],
+   "archive_crc32": "b0b38754"
+  },
+  {
+   "path": "Shourya Garg/Week 6/sweep_design.md",
+   "bytes": 3326,
+   "sha256": "532aecc249ebef634e99641f2cc52cd8820f057e2ec99856f3f90670d3a1a722",
+   "lines": 43,
+   "headings": [
+    "Sweep Design (Week 5, Person 1) - for Person 3 to run",
+    "1. What question does the sweep answer?",
+    "2. What we vary (the three \"knobs\")",
+    "3. Why only HaluEval?",
+    "4. Why layer 0 is inside the sweep (the \"words only\" control)",
+    "5. Fixed rules (same as the earlier protocols)",
+    "6. What you get at the end",
+    "7. How to run",
+    "8. Known limits"
+   ],
+   "archive_crc32": "51d3f9aa"
+  },
+  {
+   "path": "Shourya Garg/Week 6/week6_sweep.ipynb",
+   "bytes": 9089,
+   "sha256": "f9bd227fc732c3d733b34810d3d4fb0bf17cd74171b7923cd492faf29bfd6355",
+   "cells": 9,
+   "code_cells": 5,
+   "saved_outputs": 0,
+   "code_sha256": "ed3407b85f46b27eb793124fdd82457abc42553183f7dcafcc24bea8bc10871f",
+   "saved_error_types": [],
+   "defined_functions": [
+    "build_prefix_features",
+    "load_shard",
+    "sub"
+   ],
+   "topics": [
+    "logistic regression",
+    "linear probe",
+    "mass mean",
+    "prefix",
+    "standard scaler",
+    "HaluEval"
+   ],
+   "archive_crc32": "bbf164cc"
+  },
+  {
+   "path": "Shourya Garg/Week 7/week7_run.ipynb",
+   "bytes": 45195,
+   "sha256": "3ca118802c5a05ab4990967d29224603b96a4920371c86a920edb86708805215",
+   "cells": 12,
+   "code_cells": 6,
+   "saved_outputs": 11,
+   "code_sha256": "dec3a93d76dc74e7f3132053a81afc6d4328abd9fb0302fa050853e07de0fe50",
+   "saved_error_types": [],
+   "defined_functions": [
+    "boot_diff",
+    "sub",
+    "zs"
+   ],
+   "topics": [
+    "logistic regression",
+    "linear probe",
+    "mass mean",
+    "standard scaler",
+    "HaluEval",
+    "TruthfulQA",
+    "SimpleQA"
+   ],
+   "archive_crc32": "9183a358"
+  },
+  {
+   "path": "Shourya Garg/Week 8/Week8_Person1_Report.md",
+   "bytes": 8721,
+   "sha256": "99edc8f4c6e2c40f3c4efd65c9126b3196cbbc6e461c36227c3421017b7f5f40",
+   "lines": 65,
+   "headings": [
+    "Week 8 — Person 1 (Core Methodology & Novelty Lead)",
+    "1. Cross-check of Person 3's Week 7 numbers (PASS, with one file problem)",
+    "2. Where and why cross-dataset transfer degrades",
+    "3. Earliest-reliable-detection curve (central figure)",
+    "4. Failure analysis by hallucination type — blocked",
+    "5. Paper text suggestions (for Person 4)",
+    "6. Work-log entries (paste into Team Work Log, Week 8, Core Methodology)"
+   ],
+   "archive_crc32": "caa68c24"
+  },
+  {
+   "path": "Shourya Garg/Week 8/Week8_Results_Addendum.md",
+   "bytes": 5519,
+   "sha256": "c68961ac7092b1bc3ff2d55c97090624426d6477b18c13e04941ff9ea0eab05d",
+   "lines": 43,
+   "headings": [
+    "Week 8 — Person 1: results of the Colab run (addendum to Week8_Person1_Report.md)",
+    "1. The `k=128 == all` question is resolved",
+    "2. New finding: early detection needs a probe trained at that prefix length",
+    "3. Per-example ERDP (Spec v1) — mostly \"never reliable\"",
+    "4. Failure analysis (what the data supports)",
+    "Examples for Person 4 (3 cross-model, 2 single)",
+    "5. Updated work-log entries",
+    "6. Caveats to keep"
+   ],
+   "archive_crc32": "dfe3cd2b"
+  },
+  {
+   "path": "Shourya Garg/Week 8/week8_colab_run.ipynb",
+   "bytes": 209521,
+   "sha256": "2b6434177e5638367400314795d33c5523c817365434d53f426b169097ffbc4b",
+   "cells": 1,
+   "code_cells": 1,
+   "saved_outputs": 31,
+   "code_sha256": "ca5e2c576ae9e7992db23208b6d097a9993ad0c9f0c123a3b261ef97eed043d1",
+   "saved_error_types": [],
+   "defined_functions": [
+    "analyse",
+    "erdp",
+    "extract",
+    "main",
+    "prefix_means"
+   ],
+   "topics": [
+    "logistic regression",
+    "linear probe",
+    "prefix",
+    "standard scaler",
+    "Qwen2.5 base",
+    "HaluEval",
+    "hidden states"
+   ],
+   "archive_crc32": "9a59b047"
+  },
+  {
+   "path": "Shourya Garg/Week 8/week8_crosscheck_week7.csv",
+   "bytes": 2825,
+   "sha256": "657cee09d900b9385a7d6613787dfb6cfcb7cec7761471121a185396d2ca32bd",
+   "rows": 36,
+   "columns": [
+    "model",
+    "probe",
+    "src",
+    "tgt",
+    "layer",
+    "n_seeds",
+    "recomputed_mean",
+    "logged_mean",
+    "recomputed_sd",
+    "logged_sd",
+    "match"
+   ],
+   "levels": {
+    "model": [
+     "llama-3.2-3b",
+     "qwen2.5-1.5b"
+    ],
+    "probe": [
+     "logreg_cv",
+     "mass_mean"
+    ],
+    "layer": [
+     "12",
+     "16",
+     "20",
+     "24",
+     "8"
+    ]
+   },
+   "archive_crc32": "b7f87b49"
+  },
+  {
+   "path": "Shourya Garg/Week 8/week8_detection_curve.png",
+   "bytes": 146739,
+   "sha256": "9a1b1acb69582ce3f2efe39a603a1f9af62399cbfd572c0bb14e3f8f608e342d",
+   "pixels": [
+    1760,
+    640
+   ],
+   "archive_crc32": "22a272ef"
+  },
+  {
+   "path": "Shourya Garg/Week 8/week8_detection_curve_table.csv",
+   "bytes": 1538,
+   "sha256": "adfb54f74ad3784d1591c1fb6c8c0d7d8bec6a94f6d7bad0040993895908d6db",
+   "rows": 32,
+   "columns": [
+    "model",
+    "probe",
+    "k",
+    "pct_answer_seen",
+    "test_auroc",
+    "full_answer_auroc",
+    "skill_retained_pct"
+   ],
+   "levels": {
+    "model": [
+     "llama-3.2-3b",
+     "qwen2.5-1.5b"
+    ],
+    "probe": [
+     "logreg",
+     "mass_mean"
+    ],
+    "k": [
+     "1",
+     "128",
+     "16",
+     "2",
+     "32",
+     "4",
+     "64",
+     "8"
+    ]
+   },
+   "archive_crc32": "270b13bb"
+  },
+  {
+   "path": "Shourya Garg/Week 8/week8_prefix_train_mismatch.png",
+   "bytes": 99566,
+   "sha256": "be2a29246ec875f52dcd5d21f5b4fc7ea1105f3f5beab746429f6816447e1b28",
+   "pixels": [
+    1600,
+    608
+   ],
+   "archive_crc32": "cd50b461"
+  },
+  {
+   "path": "Shourya Garg/Week 8/week8_transfer_probe_vs_words.png",
+   "bytes": 71501,
+   "sha256": "243559cb907f182a13cccff2806fadc4b31f31e61e790c656114051a4e36034c",
+   "pixels": [
+    1920,
+    608
+   ],
+   "archive_crc32": "ba7d7546"
+  },
+  {
+   "path": "Shourya Garg/Week 8/week8_words_only_transfer_answer.csv",
+   "bytes": 112,
+   "sha256": "9ab6ca26506576b16244b65431322d495ee8844a3ba8c845c6a390b5e608b8b8",
+   "rows": 3,
+   "columns": [
+    "",
+    "truthfulqa",
+    "halueval",
+    "simpleqa"
+   ],
+   "levels": {},
+   "archive_crc32": "5d1de14f"
+  },
+  {
+   "path": "Shourya Garg/Week 8/week8_words_only_transfer_question.csv",
+   "bytes": 113,
+   "sha256": "5eb5986c9912132d18320258528bb75399355322af6d9fcb81be5dd0ec40308c",
+   "rows": 3,
+   "columns": [
+    "",
+    "truthfulqa",
+    "halueval",
+    "simpleqa"
+   ],
+   "levels": {},
+   "archive_crc32": "9cab4215"
+  },
+  {
+   "path": "Shourya Garg/Week 9/Week9_Person1_Analysis.md",
+   "bytes": 5448,
+   "sha256": "c18d93b35862a54a6bfb3748d7b0d9d4ec2eb44047760010f7773e5c0124a349",
+   "lines": 45,
+   "headings": [
+    "Week 9 — Person 1: compute-matched benchmark analysis, paired tests, QA",
+    "1. Accuracy and cost",
+    "2. Paired bootstrap (2,000 resamples, same test examples; significant only if the interval excludes 0)",
+    "3. Reading",
+    "4. Technical QA",
+    "5. Log entries (tab-separated, Week 9)"
+   ],
+   "archive_crc32": "bcca0acc"
+  },
+  {
+   "path": "Shourya Garg/Week 9/week9_apriori_direction_and_supervised_baselines.csv",
+   "bytes": 349,
+   "sha256": "17253a03f6de18b9059704add7187dc86e5399b255e303d60266967c407f3b27",
+   "rows": 7,
+   "columns": [
+    "method",
+    "test_auroc",
+    "ci_low",
+    "ci_high"
+   ],
+   "levels": {
+    "method": [
+     "P(true)",
+     "Probe",
+     "Self-consistency (a priori: high = true)",
+     "Semantic entropy (a priori: high = hallucination)",
+     "TF-IDF answer text (supervised)",
+     "TF-IDF question text (supervised)",
+     "Verbalised confidence"
+    ]
+   },
+   "archive_crc32": "5996672a"
+  },
+  {
+   "path": "Shourya Garg/Week 9/week9_auroc_vs_cost.png",
+   "bytes": 61689,
+   "sha256": "1524b003388685ca1de9abeb001cb858dcfc85ef86419d78d8eb66c9f297881a",
+   "pixels": [
+    1024,
+    672
+   ],
+   "archive_crc32": "1a43b8f6"
+  },
+  {
+   "path": "Shourya Garg/Week 9/week9_benchmark_colab.py",
+   "bytes": 9691,
+   "sha256": "ddcb3832b28975a05025c84681f2799b83d51fec085595fdcd3113f509cb9612",
+   "defined_functions": [
+    "analyse",
+    "auroc_ci",
+    "main",
+    "parse_conf",
+    "run_models",
+    "trunc"
+   ],
+   "topics": [
+    "linear probe",
+    "bootstrap",
+    "model generation",
+    "Qwen2.5 base",
+    "HaluEval",
+    "hidden states",
+    "P(true)",
+    "entropy"
+   ],
+   "archive_crc32": "836ba5ed"
+  },
+  {
+   "path": "Shourya Garg/Week 9/week9_final_auroc_tuned_probe.csv",
+   "bytes": 336,
+   "sha256": "c489be6cfeddc3e7165470a4e713b1d1156d99b2cc480648bfe6513f50b33063",
+   "rows": 8,
+   "columns": [
+    "method",
+    "test_auroc",
+    "ci_low",
+    "ci_high"
+   ],
+   "levels": {
+    "method": [
+     "P(true)",
+     "Probe (first run, C=0.01)",
+     "Probe (tuned C)",
+     "Self-consistency (a priori)",
+     "Semantic entropy (a priori)",
+     "TF-IDF answer",
+     "TF-IDF question",
+     "Verbalised confidence"
+    ]
+   },
+   "archive_crc32": "e889ed73"
+  },
+  {
+   "path": "Shourya Garg/Week 9/week9_final_paired_comparisons_tuned_probe.csv",
+   "bytes": 417,
+   "sha256": "540880cf397ceb74ad8c1b7a9bd191befcf2d774a3d09e3579d7e0b0d85d314a",
+   "rows": 6,
+   "columns": [
+    "comparison",
+    "difference",
+    "ci_low",
+    "ci_high",
+    "significant"
+   ],
+   "levels": {},
+   "archive_crc32": "77c3db7d"
+  },
+  {
+   "path": "Shourya Garg/Week 9/week9_method_auroc_and_cost.csv",
+   "bytes": 373,
+   "sha256": "8bd82e41e0a62da3dd1d8c4cdcd940f8116f914320851770c5b296bcd8d93cd8",
+   "rows": 5,
+   "columns": [
+    "method",
+    "direction",
+    "test_auroc",
+    "ci_low",
+    "ci_high",
+    "sec_per_example",
+    "auroc_above_chance_per_sec"
+   ],
+   "levels": {
+    "method": [
+     "P(true)",
+     "Probe (Qwen layer 28)",
+     "Self-consistency",
+     "Semantic entropy",
+     "Verbalised confidence"
+    ]
+   },
+   "archive_crc32": "ff73b83f"
+  },
+  {
+   "path": "Shourya Garg/Week 9/week9_notes.txt",
+   "bytes": 299,
+   "sha256": "acf7b1cb9a796c5bb926b4a993106a5ba9b215783c07410c588904b2cac513ff",
+   "lines": 3,
+   "headings": [],
+   "archive_crc32": "a19574ae"
+  },
+  {
+   "path": "Shourya Garg/Week 9/week9_paired_comparisons.csv",
+   "bytes": 291,
+   "sha256": "9672a1956a72b43f22349ccf3da621a3a517f3e1a7a6bb34cace66f1032fee5e",
+   "rows": 4,
+   "columns": [
+    "comparison",
+    "difference",
+    "ci_low",
+    "ci_high",
+    "significant",
+    "cost_ratio_vs_probe"
+   ],
+   "levels": {},
+   "archive_crc32": "bb7df755"
+  },
+  {
+   "path": "Shourya Garg/Week 9/week9_paired_comparisons_apriori_and_supervised.csv",
+   "bytes": 452,
+   "sha256": "61e6d9b1dec7728e064d9e4f52affc24007c3123cbc5f53adaba581cf7430ed1",
+   "rows": 6,
+   "columns": [
+    "comparison",
+    "difference",
+    "ci_low",
+    "ci_high",
+    "significant"
+   ],
+   "levels": {},
+   "archive_crc32": "83ecd8ec"
+  },
+  {
+   "path": "Shourya Ojha/LLM Internal States Reveal Hallucination Risk Faced With a Query.pdf",
+   "bytes": 1984264,
+   "sha256": "58a215de53be52ceea63d414986dd8e4585b1947d02ddf25740da2d86fb94726",
+   "pages": 17,
+   "first_heading": "Proceedings of the 7th BlackboxNLP Workshop: Analyzing and Interpreting Neural Networks for NLP , pages 88–104 November 15, 2024 ©2024 Assoc",
+   "archive_crc32": "66d6f28c"
+  },
+  {
+   "path": "Shourya Ojha/Week 1/Week 1 Summary infographic.pdf",
+   "bytes": 1225644,
+   "sha256": "44d25db78f8100890939ae8130942f4f3991b2bed077407a77742ecfa7be1e10",
+   "pages": 1,
+   "first_heading": "PERSON 2 · DATA & BASELINES · WEEK 1 Know your data before you label it Loading TruthfulQA, HaluEval and SimpleQA, checking their schemas, a",
+   "archive_crc32": "555f931f"
+  },
+  {
+   "path": "Shourya Ojha/Week 1/Week1_Person2_Data_Baselines.ipynb",
+   "bytes": 151070,
+   "sha256": "c441d644c8106c4921d928b9f9d894f9e2b109c72d860469eba1ed8cf2e3589e",
+   "cells": 25,
+   "code_cells": 24,
+   "saved_outputs": 37,
+   "code_sha256": "d0f92f8165eae39a460838116dc3a950290a8d3a719aee5fa9a789cbd4cf5b35",
+   "saved_error_types": [],
+   "defined_functions": [
+    "calculate_self_consistency",
+    "calculate_semantic_entropy",
+    "evaluate_baseline",
+    "generate_responses"
+   ],
+   "topics": [
+    "HaluEval",
+    "TruthfulQA",
+    "SimpleQA",
+    "entropy"
+   ],
+   "archive_crc32": "aa9c4a69"
+  },
+  {
+   "path": "Shourya Ojha/Week 2/labeled_dataset_v1.csv",
+   "bytes": 4461333,
+   "sha256": "de8b05ef7d96438a966d32f1930dcbe90233f2bb709fe15436b5d443a917a29f",
+   "rows": 13763,
+   "columns": [
+    "example_id",
+    "dataset_name",
+    "question",
+    "answer",
+    "label",
+    "split",
+    "source",
+    "label_method"
+   ],
+   "levels": {
+    "dataset_name": [
+     "halueval",
+     "simpleqa",
+     "truthfulqa"
+    ],
+    "label": [
+     "0",
+     "1"
+    ],
+    "split": [
+     "test",
+     "train",
+     "val"
+    ],
+    "source": [
+     "generated",
+     "teacher_forced"
+    ]
+   },
+   "archive_crc32": "88879456"
+  },
+  {
+   "path": "Shourya Ojha/Week 2/simpleqa_borderline_review.csv",
+   "bytes": 4198,
+   "sha256": "967d9555b7207dc5dcb23150424de9536ff1c29db359ffc6430e8e8bce905ae2",
+   "rows": 30,
+   "columns": [
+    "example_id",
+    "question",
+    "reference_answer",
+    "generated_answer",
+    "similarity",
+    "auto_label",
+    "manual_judgement"
+   ],
+   "levels": {},
+   "archive_crc32": "e4490bb7"
+  },
+  {
+   "path": "Shourya Ojha/Week 2/week2_labeling (2).ipynb",
+   "bytes": 368658,
+   "sha256": "2eb887ac6c026875174a5ef7af8a654b3d501b352eef8f71dc26e07c614c48c0",
+   "cells": 22,
+   "code_cells": 14,
+   "saved_outputs": 55,
+   "code_sha256": "ce259e7efe76f5612138ed29b5af5de6a21fbb88b6780aa1aa6d7dfa0a673a10",
+   "saved_error_types": [],
+   "defined_functions": [
+    "label_row",
+    "norm",
+    "split_grouped",
+    "split_plain"
+   ],
+   "topics": [
+    "linear probe",
+    "teacher forcing",
+    "model generation",
+    "Qwen2.5 base",
+    "HaluEval",
+    "TruthfulQA",
+    "SimpleQA"
+   ],
+   "archive_crc32": "d22c063d"
+  },
+  {
+   "path": "Shourya Ojha/Week 3/baseline_results.json",
+   "bytes": 978,
+   "sha256": "19c6fe33fdeb8423d7fe6ec40674ee7fcf455d806ce3e59fe31e14130554888c",
+   "top_level_keys": [
+    "cluster",
+    "cluster_thr",
+    "n_samples",
+    "model",
+    "results",
+    "cost"
+   ],
+   "archive_crc32": "15ae19ed"
+  },
+  {
+   "path": "Shourya Ojha/Week 3/baseline_scores_halueval.csv",
+   "bytes": 920306,
+   "sha256": "386034ab0741b12bb37e3f0ded1a0b6d896be7d4a3d7096911d5bcb75615fa39",
+   "rows": 1353,
+   "columns": [
+    "example_id",
+    "dataset_name",
+    "question",
+    "answer",
+    "label",
+    "split",
+    "source",
+    "label_method",
+    "question_key",
+    "semantic_entropy",
+    "self_consistency",
+    "sc_risk",
+    "n_clusters"
+   ],
+   "levels": {
+    "dataset_name": [
+     "halueval"
+    ],
+    "label": [
+     "0",
+     "1"
+    ],
+    "split": [
+     "test",
+     "val"
+    ],
+    "source": [
+     "teacher_forced"
+    ]
+   },
+   "archive_crc32": "b2d61431"
+  },
+  {
+   "path": "Shourya Ojha/Week 3/halueval_samples.jsonl",
+   "bytes": 3468460,
+   "sha256": "1fc447b0e4f0dc503ece97122c33e48f62d73d5c7805524b29fec8e7550adc48",
+   "records": 1353,
+   "fields": [
+    "gen_tokens",
+    "prompt_tokens",
+    "question",
+    "question_key",
+    "samples",
+    "seconds"
+   ],
+   "archive_crc32": "7507a402"
+  },
+  {
+   "path": "Shourya Ojha/Week 3/week3_baselines (1).ipynb",
+   "bytes": 285969,
+   "sha256": "394e84af051df6f72816c0404b6f7a80dfe0428832c4ae4d238f3948ae92f8cf",
+   "cells": 27,
+   "code_cells": 19,
+   "saved_outputs": 37,
+   "code_sha256": "fc0adbd569d4e9fdfbbd8d7b48bfebb30a23e873c4f1976bcee79234790f9d69",
+   "saved_error_types": [],
+   "defined_functions": [
+    "auroc_halluc",
+    "boot_ci",
+    "cluster",
+    "cluster_embed",
+    "cluster_exact",
+    "cost_summary",
+    "dummy_acts",
+    "entails",
+    "eval_probe",
+    "evaluate_score",
+    "fake_embed",
+    "fit_logreg",
+    "make_nli_cluster",
+    "norm",
+    "qkey",
+    "read_jsonl",
+    "run_logreg",
+    "run_logreg_all_layers",
+    "sample_answers",
+    "score_samples",
+    "self_consistency",
+    "semantic_entropy"
+   ],
+   "topics": [
+    "logistic regression",
+    "linear probe",
+    "standard scaler",
+    "model generation",
+    "Qwen2.5 base",
+    "HaluEval",
+    "cross validation",
+    "entropy"
+   ],
+   "archive_crc32": "f1b1aa8e"
+  },
+  {
+   "path": "Shourya Ojha/Week 4/class_balance.png",
+   "bytes": 29720,
+   "sha256": "7f06ce19ea673cc94737872aa39507df13f7da690829c9bb8bcc76d6e411b4b6",
+   "pixels": [
+    750,
+    480
+   ],
+   "archive_crc32": "0395e632"
+  },
+  {
+   "path": "Shourya Ojha/Week 4/lr_layer_results.csv",
+   "bytes": 612,
+   "sha256": "309f8f5b445c0b9cacef8559ab9de96852775a610325afe18450a4955540d27b",
+   "rows": 8,
+   "columns": [
+    "layer",
+    "best_C",
+    "auroc_train",
+    "auroc_val",
+    "auroc_test",
+    "seconds"
+   ],
+   "levels": {
+    "layer": [
+     "0",
+     "12",
+     "16",
+     "20",
+     "24",
+     "28",
+     "4",
+     "8"
+    ]
+   },
+   "archive_crc32": "647a64bd"
+  },
+  {
+   "path": "Shourya Ojha/Week 4/lr_per_layer.png",
+   "bytes": 52161,
+   "sha256": "8bb124681faef5b7206c38f9f938c49efa4ecc4d768ccf7d1e0a961a5c4aac98",
+   "pixels": [
+    900,
+    525
+   ],
+   "archive_crc32": "2783133b"
+  },
+  {
+   "path": "Shourya Ojha/Week 4/pca_tsne.png",
+   "bytes": 432337,
+   "sha256": "3363b6e6a8b2e957aa3ab753db4071cc38c8b3ef1afc5da1c9f49f733f7c2245",
+   "pixels": [
+    2400,
+    960
+   ],
+   "archive_crc32": "b8c10a4f"
+  },
+  {
+   "path": "Shourya Ojha/Week 4/week4_activation_analysis_FINAL (1).ipynb",
+   "bytes": 439844,
+   "sha256": "83fd843f94ebfc85d1f31792f9d3ac06ec0eb133592340c84e6b4ba627912d27",
+   "cells": 15,
+   "code_cells": 8,
+   "saved_outputs": 15,
+   "code_sha256": "7e962584802bd43720e464424658155576a12c3a238515e44eef462feab43673",
+   "saved_error_types": [],
+   "defined_functions": [
+    "_to_np",
+    "coerce_features",
+    "coerce_rows",
+    "fit_logreg",
+    "fits",
+    "layer_X",
+    "load_any",
+    "load_dataset_features",
+    "massmean_auroc",
+    "records_to_X"
+   ],
+   "topics": [
+    "logistic regression",
+    "linear probe",
+    "standard scaler",
+    "HaluEval",
+    "cross validation"
+   ],
+   "archive_crc32": "0d0de80e"
+  },
+  {
+   "path": "Shourya Ojha/Week 5/Week 5 Summary Infographic.pdf",
+   "bytes": 1015219,
+   "sha256": "1ff3624f1781a0512e5931e82e507c815499ba3b953a9c3b9add2f1fcd399b9a",
+   "pages": 1,
+   "first_heading": "PERSON 2 · DATA & BASELINES · WEEK 5 Where do we draw the line? ROC-based threshold tuning for the mass-mean and logistic-regression probes:",
+   "archive_crc32": "0e51ff27"
+  },
+  {
+   "path": "Shourya Ojha/Week 5/ensemble_auroc_ci.csv",
+   "bytes": 736,
+   "sha256": "c306b7820c5cdf69600a5e4bae2a90b31d68ef60a5b38e5e0a714dee0a65cb92",
+   "rows": 12,
+   "columns": [
+    "model",
+    "dataset",
+    "probe",
+    "layer",
+    "ensemble_test_auroc",
+    "ci95"
+   ],
+   "levels": {
+    "dataset": [
+     "halueval",
+     "simpleqa",
+     "truthfulqa"
+    ],
+    "model": [
+     "llama-3.2-3b",
+     "qwen2.5-1.5b"
+    ],
+    "probe": [
+     "logreg",
+     "mass_mean"
+    ],
+    "layer": [
+     "12",
+     "16",
+     "24",
+     "8"
+    ]
+   },
+   "archive_crc32": "3f0ffdeb"
+  },
+  {
+   "path": "Shourya Ojha/Week 5/roc_thresholds_week5.png",
+   "bytes": 189655,
+   "sha256": "cd62537c79d11367eb18f504c3744a01ab7566929b40b7e783baab076a6b4db2",
+   "pixels": [
+    1980,
+    1200
+   ],
+   "archive_crc32": "b3383dd2"
+  },
+  {
+   "path": "Shourya Ojha/Week 5/threshold_tuning_week5.csv",
+   "bytes": 8244,
+   "sha256": "4611ed28b7726d39481f7b3063528dedcc68c7d1428ed8b476268bd545ea783f",
+   "rows": 48,
+   "columns": [
+    "model",
+    "dataset",
+    "probe",
+    "layer",
+    "rule",
+    "auroc_val",
+    "auroc_test",
+    "val_tpr",
+    "test_tpr",
+    "test_fpr",
+    "test_precision",
+    "test_bal_acc",
+    "n_val_halluc",
+    "n_test_halluc",
+    "n_test"
+   ],
+   "levels": {
+    "dataset": [
+     "halueval",
+     "simpleqa",
+     "truthfulqa"
+    ],
+    "model": [
+     "llama-3.2-3b",
+     "qwen2.5-1.5b"
+    ],
+    "probe": [
+     "logreg",
+     "mass_mean"
+    ],
+    "layer": [
+     "12",
+     "16",
+     "24",
+     "8"
+    ]
+   },
+   "archive_crc32": "96f1cd9a"
+  },
+  {
+   "path": "Shourya Ojha/Week 5/week5_threshold_tuning_v2_(1).ipynb",
+   "bytes": 211504,
+   "sha256": "874c819a01181778953c95770b1752feab7d9310a40eef523d1757a97391ccd5",
+   "cells": 11,
+   "code_cells": 7,
+   "saved_outputs": 12,
+   "code_sha256": "be5eb8a263f85248958fcb833ecc4fa04989a99827414fc1757951d552247c22",
+   "saved_error_types": [],
+   "defined_functions": [
+    "_load_records",
+    "auroc_h",
+    "boot_ci",
+    "fit_risk",
+    "metrics_at",
+    "ms",
+    "run_layer",
+    "sub",
+    "thr_for_recall",
+    "thresholds_val_only",
+    "youden"
+   ],
+   "topics": [
+    "logistic regression",
+    "linear probe",
+    "mass mean",
+    "standard scaler",
+    "HaluEval",
+    "TruthfulQA",
+    "SimpleQA"
+   ],
+   "archive_crc32": "595428d9"
+  },
+  {
+   "path": "Shourya Ojha/Week 6/Person2_Week6_Improved (1).ipynb",
+   "bytes": 636272,
+   "sha256": "c19ab089196bdb4caa05e23ad14c33c4c86700ffb2cfa6f7ad2f96c9f4d4cbce",
+   "cells": 22,
+   "code_cells": 11,
+   "saved_outputs": 44,
+   "code_sha256": "de79d2f22a6fd02fdf9379a451101c0e4793b5a22db8a7dcdc16a97d4dd1b0fc",
+   "saved_error_types": [],
+   "defined_functions": [
+    "find_all_files",
+    "find_one",
+    "layer_chart",
+    "locate_model_folder",
+    "plot_heatmap",
+    "record_check"
+   ],
+   "topics": [
+    "linear probe",
+    "mass mean",
+    "HaluEval",
+    "TruthfulQA",
+    "SimpleQA",
+    "transfer"
+   ],
+   "archive_crc32": "7ca5da65"
+  },
+  {
+   "path": "Shourya Ojha/Week 6/generalisation_heatmap_template.png",
+   "bytes": 136092,
+   "sha256": "4011709cd8203560763e73fc5b6494389b85935c7a831e0a3151cabe4f36bcd9",
+   "pixels": [
+    1839,
+    1460
+   ],
+   "archive_crc32": "5018c255"
+  },
+  {
+   "path": "Shourya Ojha/Week 6/generalisation_matrix_template.csv",
+   "bytes": 1682,
+   "sha256": "dd8e55ad565c4a8e09abfc1b056ade31a8a28f672b32bbb86feb3476ca74fee2",
+   "rows": 36,
+   "columns": [
+    "model",
+    "probe",
+    "train_dataset",
+    "test_dataset",
+    "auroc_mean",
+    "auroc_std",
+    "n_seeds"
+   ],
+   "levels": {
+    "model": [
+     "llama-3.2-3b",
+     "qwen2.5-1.5b"
+    ],
+    "probe": [
+     "logreg",
+     "mass_mean"
+    ]
+   },
+   "archive_crc32": "0b0ab005"
+  },
+  {
+   "path": "Shourya Ojha/Week 6/layerwise_test_accuracy.png",
+   "bytes": 298189,
+   "sha256": "4c62620fbe776bd0bb0e677cf32ffefa881abbeacc7492959a6528633dae3eb3",
+   "pixels": [
+    2681,
+    1329
+   ],
+   "archive_crc32": "d64ee93d"
+  },
+  {
+   "path": "Shourya Ojha/Week 6/layerwise_test_auroc.png",
+   "bytes": 310092,
+   "sha256": "74e870bd1260c27406a9690a1ee0d32d75d7e6aa85875cbb0d9c4d8546c99982",
+   "pixels": [
+    2681,
+    1329
+   ],
+   "archive_crc32": "f1ecee25"
+  },
+  {
+   "path": "Shourya Ojha/Week 6/week6_best_layer_table.csv",
+   "bytes": 1010,
+   "sha256": "a52e4bac26b215b244a90bbbc29ad28a298f93f37fd4f4f6fe4536b9ba993e30",
+   "rows": 12,
+   "columns": [
+    "model",
+    "dataset",
+    "probe",
+    "layer",
+    "val_auroc",
+    "test_auroc",
+    "test_accuracy"
+   ],
+   "levels": {
+    "dataset": [
+     "halueval",
+     "simpleqa",
+     "truthfulqa"
+    ],
+    "model": [
+     "llama-3.2-3b",
+     "qwen2.5-1.5b"
+    ],
+    "probe": [
+     "logreg",
+     "mass_mean"
+    ],
+    "layer": [
+     "12",
+     "16",
+     "24",
+     "8"
+    ]
+   },
+   "archive_crc32": "7075fe4d"
+  },
+  {
+   "path": "Shourya Ojha/Week 6/week6_crosscheck.csv",
+   "bytes": 1283,
+   "sha256": "0ecd672dc3b511382d1c4e5fee0a1dc5f79829219b6570eb0eb3ac1d3484a587",
+   "rows": 22,
+   "columns": [
+    "check",
+    "mine",
+    "logged",
+    "diff",
+    "result"
+   ],
+   "levels": {},
+   "archive_crc32": "5181a4a9"
+  },
+  {
+   "path": "Shourya Ojha/Week 6/week6_layerwise_mean_std.csv",
+   "bytes": 18660,
+   "sha256": "6ab71365e616a863c1e8db11ef689eab31266850ff0d2bc4531fc4fd07b1d674",
+   "rows": 96,
+   "columns": [
+    "model",
+    "dataset",
+    "probe",
+    "layer",
+    "val_accuracy_mean",
+    "val_accuracy_std",
+    "val_auroc_mean",
+    "val_auroc_std",
+    "test_accuracy_mean",
+    "test_accuracy_std",
+    "test_auroc_mean",
+    "test_auroc_std"
+   ],
+   "levels": {
+    "dataset": [
+     "halueval",
+     "simpleqa",
+     "truthfulqa"
+    ],
+    "model": [
+     "llama-3.2-3b",
+     "qwen2.5-1.5b"
+    ],
+    "probe": [
+     "logreg",
+     "mass_mean"
+    ],
+    "layer": [
+     "0",
+     "12",
+     "16",
+     "20",
+     "24",
+     "28",
+     "4",
+     "8"
+    ]
+   },
+   "archive_crc32": "daf6dd70"
+  },
+  {
+   "path": "Shourya Ojha/Week 7/Person2_Week7_Final_Organized.ipynb",
+   "bytes": 78740,
+   "sha256": "9d9855f279d23d64b904226533e85c35c26583c9f0662433c96dc6284c15c6a1",
+   "cells": 21,
+   "code_cells": 10,
+   "saved_outputs": 24,
+   "code_sha256": "25d7436aa31c1fd9a0398d5eb483e36bf0d18eea0f78544143d6ae5283cd9796",
+   "saved_error_types": [],
+   "defined_functions": [
+    "locate_file"
+   ],
+   "topics": [
+    "linear probe"
+   ],
+   "archive_crc32": "6bc002b6"
+  },
+  {
+   "path": "Shourya Ojha/Week 7/Person2_Week7_Final_Submission.zip",
+   "bytes": 1733252,
+   "sha256": "813670c402361551b79ae5e441d6ef0a697b9dde96e5a766760999b0c6cd85a7",
+   "members": [
+    {
+     "path": "week7_corrected_token_position_table.csv",
+     "bytes": 4620,
+     "sha256": "2a3cc024f49ae9196b5901246a9b2d0aab2753ca05a0eac4fb6953500bce7575",
+     "rows": 36,
+     "columns": [
+      "model",
+      "probe",
+      "k",
+      "test_accuracy_mean",
+      "test_accuracy_std",
+      "test_auc_mean",
+      "test_auc_std",
+      "val_auc_mean",
+      "seeds"
+     ],
+     "levels": {
+      "model": [
+       "llama-3.2-3b",
+       "qwen2.5-1.5b"
+      ],
+      "probe": [
+       "logreg",
+       "mass_mean"
+      ],
+      "k": [
+       "1",
+       "128",
+       "16",
+       "2",
+       "32",
+       "4",
+       "64",
+       "8",
+       "all"
+      ]
+     }
+    },
+    {
+     "path": "week7_final_crosscheck.csv",
+     "bytes": 7546,
+     "sha256": "bfd00f8bdeb7a8716c0e4b0f2a6959b1a96eff0a4e55eea34324d7bed7cd8848",
+     "rows": 36,
+     "columns": [
+      "model",
+      "probe",
+      "k",
+      "selected_test_auc_mean_provided",
+      "selected_test_auc_std_provided",
+      "selected_val_auc_mean_provided",
+      "selected_val_auc_std_provided",
+      "selected_layer_mean_provided",
+      "seeds_provided",
+      "selected_test_auc_mean_recomputed",
+      "selected_test_auc_std_recomputed",
+      "selected_val_auc_mean_recomputed",
+      "selected_val_auc_std_recomputed",
+      "selected_layer_mean_recomputed",
+      "seeds_recomputed",
+      "_merge"
+     ],
+     "levels": {
+      "model": [
+       "llama-3.2-3b",
+       "qwen2.5-1.5b"
+      ],
+      "probe": [
+       "logreg",
+       "mass_mean"
+      ],
+      "k": [
+       "1",
+       "128",
+       "16",
+       "2",
+       "32",
+       "4",
+       "64",
+       "8",
+       "all"
+      ]
+     }
+    },
+    {
+     "path": "week7_layer0_control_and_gain_table.csv",
+     "bytes": 6250,
+     "sha256": "0a563a7985ff6b672eee14141035b9ee0653e7f2948b9b606445eb1aae592d42",
+     "rows": 36,
+     "columns": [
+      "model",
+      "probe",
+      "k",
+      "selected_layer_mean",
+      "selected_test_auc_mean",
+      "layer0_test_auc_mean",
+      "auc_gain_mean",
+      "auc_gain_std",
+      "selected_accuracy_mean",
+      "layer0_accuracy_mean",
+      "accuracy_gain_mean",
+      "seeds"
+     ],
+     "levels": {
+      "model": [
+       "llama-3.2-3b",
+       "qwen2.5-1.5b"
+      ],
+      "probe": [
+       "logreg",
+       "mass_mean"
+      ],
+      "k": [
+       "1",
+       "128",
+       "16",
+       "2",
+       "32",
+       "4",
+       "64",
+       "8",
+       "all"
+      ]
+     }
+    },
+    {
+     "path": "week7_layer_accuracy_llama-3.2-3b_logreg.png",
+     "bytes": 121963,
+     "sha256": "eea945a3299506c28a366e898df2c3c5957f83028cc81a574c55fddd86f1e02f",
+     "pixels": [
+      2400,
+      1500
+     ]
+    },
+    {
+     "path": "week7_layer_accuracy_llama-3.2-3b_mass_mean.png",
+     "bytes": 125063,
+     "sha256": "2cd7ccef3981bacf97cce565255e86905eb64f177438973874d5fd3b39bc045c",
+     "pixels": [
+      2400,
+      1500
+     ]
+    },
+    {
+     "path": "week7_layer_accuracy_qwen2.5-1.5b_logreg.png",
+     "bytes": 124558,
+     "sha256": "9342598e907482e5393f17766c638c09f85c0b2d4cd84dcfed4a16062d764bc4",
+     "pixels": [
+      2400,
+      1500
+     ]
+    },
+    {
+     "path": "week7_layer_accuracy_qwen2.5-1.5b_mass_mean.png",
+     "bytes": 107949,
+     "sha256": "1ded557c35a3c4195778f94f4089bcab8e0560d42f44fb28c3b191473c37b3f3",
+     "pixels": [
+      2400,
+      1500
+     ]
+    },
+    {
+     "path": "week7_layer_auroc_llama-3.2-3b_logreg.png",
+     "bytes": 110808,
+     "sha256": "d1a0dd22060ac3f345b7f377aa8e0180d52dd2e3353d79485bc4df8df1f4ea21",
+     "pixels": [
+      2400,
+      1500
+     ]
+    },
+    {
+     "path": "week7_layer_auroc_llama-3.2-3b_mass_mean.png",
+     "bytes": 117913,
+     "sha256": "768aa22a16938b741177223266a525816ec3f294e3ae33c6ce90eca9e2169ef8",
+     "pixels": [
+      2400,
+      1500
+     ]
+    },
+    {
+     "path": "week7_layer_auroc_qwen2.5-1.5b_logreg.png",
+     "bytes": 107555,
+     "sha256": "7feda2986146f2e38c5c57581484f197aeaba8d86de0b77f2fe1411b83b64f77",
+     "pixels": [
+      2400,
+      1500
+     ]
+    },
+    {
+     "path": "week7_layer_auroc_qwen2.5-1.5b_mass_mean.png",
+     "bytes": 116096,
+     "sha256": "f5a4c77c0087ce6c16b7c118092b595a1bfbff67a73b7bec8824081a36fad157",
+     "pixels": [
+      2400,
+      1500
+     ]
+    },
+    {
+     "path": "week7_layerwise_summary_table.csv",
+     "bytes": 3456,
+     "sha256": "cb050e8a7a17ada567dc739db855e6a461b796efa1b3b7b1d0f30ddd0b601d55",
+     "rows": 32,
+     "columns": [
+      "model",
+      "probe",
+      "layer",
+      "test_accuracy_mean",
+      "test_accuracy_std",
+      "test_auc_mean",
+      "test_auc_std",
+      "seeds"
+     ],
+     "levels": {
+      "model": [
+       "llama-3.2-3b",
+       "qwen2.5-1.5b"
+      ],
+      "probe": [
+       "logreg",
+       "mass_mean"
+      ],
+      "layer": [
+       "0",
+       "12",
+       "16",
+       "20",
+       "24",
+       "28",
+       "4",
+       "8"
+      ]
+     }
+    },
+    {
+     "path": "week7_token_accuracy_llama-3.2-3b_logreg.png",
+     "bytes": 156316,
+     "sha256": "e9c43476ca768bb9cca5179b52dc45c920f313c2bef98a2c67e8e2205ca965a4",
+     "pixels": [
+      2400,
+      1500
+     ]
+    },
+    {
+     "path": "week7_token_accuracy_llama-3.2-3b_mass_mean.png",
+     "bytes": 145833,
+     "sha256": "079380de1f17d166553bdc5ca5c07fbf7cc2096c9f032da04b726b55b91cd4a2",
+     "pixels": [
+      2400,
+      1500
+     ]
+    },
+    {
+     "path": "week7_token_accuracy_qwen2.5-1.5b_logreg.png",
+     "bytes": 131999,
+     "sha256": "7e34bd4d2b206ca65d2ef961f8deaf6b716d88650541c66d3ee19b00fcd1320e",
+     "pixels": [
+      2400,
+      1500
+     ]
+    },
+    {
+     "path": "week7_token_accuracy_qwen2.5-1.5b_mass_mean.png",
+     "bytes": 150308,
+     "sha256": "4e4340839022035fddad89f9988023578e26c7c999f4ef9343529b6081b10ebe",
+     "pixels": [
+      2400,
+      1500
+     ]
+    },
+    {
+     "path": "week7_token_auroc_llama-3.2-3b_logreg.png",
+     "bytes": 129848,
+     "sha256": "1e05da9a095e375af6700936af18bf8fb3a0ffe46c9064d5484de8579837310b",
+     "pixels": [
+      2400,
+      1500
+     ]
+    },
+    {
+     "path": "week7_token_auroc_llama-3.2-3b_mass_mean.png",
+     "bytes": 146246,
+     "sha256": "4daede1569426fff084414a078d3fab4e1a76b8badc395397425327efd254606",
+     "pixels": [
+      2400,
+      1500
+     ]
+    },
+    {
+     "path": "week7_token_auroc_qwen2.5-1.5b_logreg.png",
+     "bytes": 136708,
+     "sha256": "8184416ce1ea270b7a549e6bc28f1dee685a9a54165932cc88ec0262835e3d75",
+     "pixels": [
+      2400,
+      1500
+     ]
+    },
+    {
+     "path": "week7_token_auroc_qwen2.5-1.5b_mass_mean.png",
+     "bytes": 164574,
+     "sha256": "1cd7baef056a75c8d5f118ffb9e31324ea58a63ca1b58b75e97b757eedee85be",
+     "pixels": [
+      2400,
+      1500
+     ]
+    },
+    {
+     "path": "week7_validation_report.csv",
+     "bytes": 325,
+     "sha256": "24803e818880ddffc3436407f3897a41623e8cb6fa9ad19c9ba410a2322e7b11",
+     "rows": 9,
+     "columns": [
+      "check",
+      "passed"
+     ],
+     "levels": {}
+    }
+   ],
+   "archive_crc32": "6a734e7c"
+  },
+  {
+   "path": "Shourya Ojha/Week 8/generalisation_heatmap.png",
+   "bytes": 301647,
+   "sha256": "e1119c277778eeebdfce379942e9141a9a067866644bc4b176c4bc5732159804",
+   "pixels": [
+    2074,
+    1598
+   ],
+   "archive_crc32": "e374aae0"
+  },
+  {
+   "path": "Shourya Ojha/Week 8/generalisation_heatmap_layer0_control.png",
+   "bytes": 222375,
+   "sha256": "c56295011d5d0eccb7920a18323d1878e5bff21b241cdd506e3a85066178c2a1",
+   "pixels": [
+    2074,
+    1598
+   ],
+   "archive_crc32": "6252b18a"
+  },
+  {
+   "path": "Shourya Ojha/Week 8/generalisation_matrix_tidy.csv",
+   "bytes": 3941,
+   "sha256": "9551b044661a956c0070a0526074b7b43b0a0c5a0fb591064d72ef1aa5684b07",
+   "rows": 36,
+   "columns": [
+    "model",
+    "probe",
+    "train_dataset",
+    "test_dataset",
+    "layer",
+    "auroc_mean",
+    "auroc_std",
+    "ci_lo",
+    "ci_hi",
+    "kind",
+    "layer0_auroc",
+    "length_only_auroc",
+    "sig_below_chance",
+    "sig_above_chance"
+   ],
+   "levels": {
+    "model": [
+     "llama-3.2-3b",
+     "qwen2.5-1.5b"
+    ],
+    "probe": [
+     "logreg_cv",
+     "mass_mean"
+    ],
+    "layer": [
+     "12",
+     "16",
+     "20",
+     "24",
+     "8"
+    ]
+   },
+   "archive_crc32": "47224001"
+  },
+  {
+   "path": "Shourya Ojha/Week 8/week8_crosscheck.csv",
+   "bytes": 2785,
+   "sha256": "2219e736c511f191a3285b3db0488f319ce0e6b107754df231781e4549c2228e",
+   "rows": 36,
+   "columns": [
+    "check",
+    "n_seeds",
+    "mean_diff",
+    "std_diff",
+    "result"
+   ],
+   "levels": {},
+   "archive_crc32": "1e477585"
+  },
+  {
+   "path": "Shourya Ojha/Week 8/week8_generalisation_heatmap_fixed.ipynb",
+   "bytes": 423634,
+   "sha256": "5d22d391252175c02238901620d0564c600ffb8d387eb186f1beffec9ea69922",
+   "cells": 12,
+   "code_cells": 7,
+   "saved_outputs": 18,
+   "code_sha256": "0380b179c5016ec4e0b6fc2704cf0033afb65b043d083f965fe0a414f6e4d605",
+   "saved_error_types": [],
+   "defined_functions": [
+    "plot_heatmap",
+    "sub"
+   ],
+   "topics": [
+    "linear probe",
+    "mass mean",
+    "HaluEval",
+    "TruthfulQA",
+    "SimpleQA",
+    "transfer"
+   ],
+   "archive_crc32": "c420f989"
+  },
+  {
+   "path": "Shourya Ojha/Week 8/week8_summary.csv",
+   "bytes": 225,
+   "sha256": "69da160abe79bad40fbc5e311af7f02f43d303bcb72b11158268268bc831ed94",
+   "rows": 7,
+   "columns": [
+    "",
+    "value"
+   ],
+   "levels": {},
+   "archive_crc32": "59029628"
+  },
+  {
+   "path": "Shourya Ojha/Week 8/week8_sweep_crosscheck.csv",
+   "bytes": 839,
+   "sha256": "3f48d6b12e1df7af22fc18fb55645cee7598a5d83602a6b362de19397a3689b6",
+   "rows": 16,
+   "columns": [
+    "model",
+    "layer",
+    "mine_mean",
+    "sweep_mean",
+    "mean_diff",
+    "max_per_seed_diff",
+    "result"
+   ],
+   "levels": {
+    "model": [
+     "llama-3.2-3b",
+     "qwen2.5-1.5b"
+    ],
+    "layer": [
+     "0",
+     "12",
+     "16",
+     "20",
+     "24",
+     "28",
+     "4",
+     "8"
+    ]
+   },
+   "archive_crc32": "d084687b"
+  },
+  {
+   "path": "Shourya Ojha/Week 9/Person2_Week9_Complete_Workbook.ipynb",
+   "bytes": 115888,
+   "sha256": "c7678c61b005796208aa5a2350d6c97adc0ff8dfa6109b10fb82357e252acbaa",
+   "cells": 24,
+   "code_cells": 13,
+   "saved_outputs": 27,
+   "code_sha256": "e8ce52518dda719b982a6cfd91748c696a8268c7ac2403fb06c1d0cf8242d132",
+   "saved_error_types": [],
+   "defined_functions": [
+    "auroc_h",
+    "boot_ci",
+    "build_ptrue_prompt",
+    "build_verbal_prompt",
+    "evaluate",
+    "fake_scorer",
+    "make_hf_scorer",
+    "paired_boot_auc_diff",
+    "parse_confidence",
+    "ptrue_from_logprobs",
+    "read_jsonl",
+    "run_scoring",
+    "safe_auc",
+    "scorer",
+    "sync",
+    "youden"
+   ],
+   "topics": [
+    "prefix",
+    "bootstrap",
+    "model generation",
+    "Qwen2.5 base",
+    "HaluEval",
+    "P(true)",
+    "entropy"
+   ],
+   "archive_crc32": "05a1d30c"
+  },
+  {
+   "path": "Shourya Ojha/Week 9/week9_cost_normalized_summary.csv",
+   "bytes": 252,
+   "sha256": "030c932c67496b1ff31a9f7faa6fcce217c9d31a32f795f17ffc8b9030156db3",
+   "rows": 1,
+   "columns": [
+    "model",
+    "dataset",
+    "n_scored",
+    "ptok_mean",
+    "vtok_mean",
+    "gtok_mean",
+    "sec_per_ex_ptrue",
+    "sec_per_ex_verbal",
+    "ptrue_auroc_per_second"
+   ],
+   "levels": {
+    "dataset": [
+     "halueval"
+    ],
+    "model": [
+     "qwen2.5-1.5b"
+    ]
+   },
+   "archive_crc32": "edecf4c4"
+  },
+  {
+   "path": "Shourya Ojha/Week 9/week9_matched_comparison.csv",
+   "bytes": 234,
+   "sha256": "e7b8ad58eb6a54adcd580c753939c44056d2055029159efd05808d450566c8c0",
+   "rows": 4,
+   "columns": [
+    "method",
+    "n_common",
+    "n_hallucinated",
+    "n_true",
+    "matched_test_auroc"
+   ],
+   "levels": {
+    "method": [
+     "P(true)",
+     "Self-consistency risk",
+     "Semantic entropy",
+     "Verbalised confidence"
+    ]
+   },
+   "archive_crc32": "d6b64683"
+  },
+  {
+   "path": "Shourya Ojha/Week 9/week9_matched_examples.csv",
+   "bytes": 3618,
+   "sha256": "c603868d0ff7c959aaaef6df872cc765505ab5901d88adc275158b24dfdfca31",
+   "rows": 40,
+   "columns": [
+    "example_id",
+    "label_p3",
+    "ptrue_p3",
+    "verbal_conf_p3",
+    "semantic_entropy",
+    "sc_risk",
+    "label_fresh",
+    "ptrue_fresh",
+    "verbal_conf_fresh",
+    "label"
+   ],
+   "levels": {
+    "label": [
+     "0",
+     "1"
+    ]
+   },
+   "archive_crc32": "8a31facd"
+  },
+  {
+   "path": "Shourya Ojha/Week 9/week9_paired_bootstrap_comparisons.csv",
+   "bytes": 260,
+   "sha256": "a99e4acc5e2425d452a75d4eee346d7185f4062763b5bd3a871cb067a219baaa",
+   "rows": 2,
+   "columns": [
+    "comparison",
+    "n",
+    "auc_diff",
+    "ci95_low",
+    "ci95_high",
+    "significant_95pct"
+   ],
+   "levels": {},
+   "archive_crc32": "ca26fbfc"
+  },
+  {
+   "path": "Shourya Ojha/Week 9/week9_ptrue_cost.csv",
+   "bytes": 154,
+   "sha256": "d838f9e053eea65d584d99b0f19aa292b5a15e91ff96272062802fb4210da5d0",
+   "rows": 1,
+   "columns": [
+    "model",
+    "dataset",
+    "n_scored",
+    "ptok_mean",
+    "vtok_mean",
+    "gtok_mean",
+    "sec_per_ex_ptrue",
+    "sec_per_ex_verbal"
+   ],
+   "levels": {
+    "dataset": [
+     "halueval"
+    ],
+    "model": [
+     "qwen2.5-1.5b"
+    ]
+   },
+   "archive_crc32": "065bea85"
+  },
+  {
+   "path": "Shourya Ojha/Week 9/week9_ptrue_results.csv",
+   "bytes": 595,
+   "sha256": "645cd3c9cac09c82803fbde2455563cdd4259a5647c2f000708b3442e24a2372",
+   "rows": 3,
+   "columns": [
+    "model",
+    "dataset",
+    "method",
+    "n_test",
+    "n_test_halluc",
+    "auroc_val",
+    "auroc_test",
+    "ci95_test",
+    "thr_from_val",
+    "test_tpr",
+    "test_fpr",
+    "verbal_parse_rate",
+    "mean_p_mass"
+   ],
+   "levels": {
+    "dataset": [
+     "halueval"
+    ],
+    "model": [
+     "qwen2.5-1.5b"
+    ],
+    "method": [
+     "P(true)",
+     "verbalised (fail=0.5)",
+     "verbalised (parsed only)"
+    ]
+   },
+   "archive_crc32": "c0ad4fbe"
+  },
+  {
+   "path": "Shourya Ojha/Week 9/week9_ptrue_scores.csv",
+   "bytes": 218391,
+   "sha256": "ebb4b1ff9036561288f05430f24a2cd1f6f194779b12960aa5ef2ebf6b99d0cd",
+   "rows": 1353,
+   "columns": [
+    "example_id",
+    "model",
+    "ptrue",
+    "p_mass",
+    "verbal_text",
+    "ptok",
+    "vtok",
+    "gtok",
+    "sec_ptrue",
+    "sec_verbal",
+    "verbal_conf",
+    "dataset_name",
+    "label",
+    "split",
+    "source"
+   ],
+   "levels": {
+    "dataset_name": [
+     "halueval"
+    ],
+    "model": [
+     "qwen2.5-1.5b"
+    ],
+    "label": [
+     "0",
+     "1"
+    ],
+    "split": [
+     "test",
+     "val"
+    ],
+    "source": [
+     "teacher_forced"
+    ]
+   },
+   "archive_crc32": "a8b64018"
+  },
+  {
+   "path": "Shourya Ojha/Week 9/week9_run_manifest.json",
+   "bytes": 484,
+   "sha256": "9d82840e62a7d1edf60696d8474a3018a897b0179b94d0a5cfa610fb3ef45a74",
+   "top_level_keys": [
+    "run_timestamp_utc",
+    "python",
+    "platform",
+    "seed",
+    "models",
+    "datasets",
+    "splits",
+    "max_per_split",
+    "batch_size",
+    "max_answer_tokens",
+    "torch",
+    "transformers",
+    "sklearn",
+    "cuda_available",
+    "gpu"
+   ],
+   "archive_crc32": "0c81e392"
+  },
+  {
+   "path": "Shreya Tyagi/IEEE_Research_Paper_Skeleton_Person4.pdf",
+   "bytes": 393174,
+   "sha256": "d04e540d498daac84241bd1557631bc2353b4a1281ed24a775a96b725523969c",
+   "pages": 3,
+   "first_heading": "PRE-COMPLETION HALLUCINATION DETECTION [Shreya Tyagi] [Tanu Singh] [Shourya Garg] [Shourya Ojha] Department of Computer Science and Engineer",
+   "archive_crc32": "14368adc"
+  },
+  {
+   "path": "Shreya Tyagi/Literature_Survey.docx.pdf",
+   "bytes": 427078,
+   "sha256": "24ec472527396207714bda86fe12c319fe6284b7608f1aa9aea0996674d898ca",
+   "pages": 4,
+   "first_heading": "LITERATURE SURVEY Pre-Completion Hallucination Detection via Internal Activation Probing 1. Introduction Large language models (LLMs) can ge",
+   "archive_crc32": "0b0ef9de"
+  },
+  {
+   "path": "Shreya Tyagi/Person4_Week3_Final.pdf",
+   "bytes": 304962,
+   "sha256": "cd3e1e7ca706d3de7e8df4b38f435253f7544cf5cdde0339e65834d1f5790b70",
+   "pages": 2,
+   "first_heading": "1 Dataset and Preprocessing This section describes how the three datasets used in the study are labelled, organised, and prepared for the la",
+   "archive_crc32": "3e4ae982"
+  },
+  {
+   "path": "Shreya Tyagi/Preemptively Detecting and Mitigating Hallucinations in LMs.pdf",
+   "bytes": 1531300,
+   "sha256": "47fa614a228029515cebb98c5ece11d887d51ef7ee854ca6e26d87974b14c847",
+   "pages": 16,
+   "first_heading": "arXiv:2410.02899v2 [cs.CL] 24 Jun 2025 FACTCHECKMATE : Preemptively Detecting and Mitigating Hallucinations in LMs Deema Alnuhait1* , Neeraj",
+   "archive_crc32": "a286f525"
+  },
+  {
+   "path": "Shreya Tyagi/Shreya_Tyagi_Week4.pdf",
+   "bytes": 356810,
+   "sha256": "7f46a0549dffbb13d8f504d93df086d1bb9b1ec16dab1f37782112ec72d4c890",
+   "pages": 1,
+   "first_heading": "WEEK 4 – PERSON 4 Novelty Framing and Methodology Project: Pre-completion Hallucination Detection Using Internal Activation Probing Name: Sh",
+   "archive_crc32": "aef3fc48"
+  },
+  {
+   "path": "Shreya Tyagi/Shreya_Tyagi_Week5_Final.pdf",
+   "bytes": 264061,
+   "sha256": "8441c9e7dac81585cdbcb44a699484a0a3d29d26581152c477a38ee216e524a4",
+   "pages": 2,
+   "first_heading": "Week 5 – Person 4 Methodology Draft and Results Section Structure Pre-completion Hallucination Detection Using Internal Activation Probing S",
+   "archive_crc32": "d19ac823"
+  },
+  {
+   "path": "Shreya Tyagi/Shreya_Tyagi_Week6_Probe_Comparison.pdf",
+   "bytes": 420974,
+   "sha256": "86e3dce564ac3f0c774a5371450a5c1d1142183916ee7b9dffdbd38f188fee97",
+   "pages": 2,
+   "first_heading": "WEEK 6 – RESULTS: PROBE COMPARISON Pre-completion Hallucination Detection Using Internal Activation Probing Shreya Tyagi | Person 4 – Litera",
+   "archive_crc32": "b7a2251d"
+  },
+  {
+   "path": "Shreya Tyagi/Shreya_Tyagi_Week7_Final.pdf",
+   "bytes": 442995,
+   "sha256": "98a9584422e85188cb373aa935b9df72e052295c56a58ad6ecaac514b4e9eda1",
+   "pages": 2,
+   "first_heading": "WEEK 7 – RESULTS: LAYER-WISE ACCURACY Pre-completion Hallucination Detection Using Internal Activation Probing Shreya Tyagi | Person 4 – Lit",
+   "archive_crc32": "df00bf09"
+  },
+  {
+   "path": "Shreya Tyagi/Shreya_Tyagi_Week8_Final.pdf",
+   "bytes": 380543,
+   "sha256": "6bd422eb93cd837d4f828b66ca252b97a3f9875ce976264b257d0b04d7862043",
+   "pages": 3,
+   "first_heading": "WEEK 8 – RESULTS: GENERALISATION AND FAILURE ANALYSIS Pre-completion Hallucination Detection Using Internal Activation Probing Shreya Tyagi ",
+   "archive_crc32": "6df444bc"
+  },
+  {
+   "path": "Shreya Tyagi/Week2_Person4_Final.pdf",
+   "bytes": 242326,
+   "sha256": "dab9003949c806962ae55eb77ec3c70a3dbc4dd8605e5c7f288f2edd84e3ccc2",
+   "pages": 2,
+   "first_heading": "WEEK 2 – PERSON 4 Introduction Draft Project: Pre-Completion Hallucination Detection I. Introduction Large Language Models (LLMs) have demon",
+   "archive_crc32": "804d4aa1"
+  },
+  {
+   "path": "Tanu Singh/Semantic_Entropy_Probs.pdf",
+   "bytes": 1211336,
+   "sha256": "60dad6285db071906aa76534f4cd937bf4e56f7f8083b64057d5408d582ef25c",
+   "pages": 22,
+   "first_heading": "Semantic Entropy Probes: Robust and Cheap Hallucination Detection in LLMs Jannik Kossen1∗ Jiatong Han1∗† Muhammed Razzak1∗ Lisa Schut1 Shres",
+   "archive_crc32": "d846f72d"
+  },
+  {
+   "path": "Tanu Singh/WEEK_4/Week4_extract.ipynb",
+   "bytes": 4798893,
+   "sha256": "a2a52382fe4850722afc753c5ac35490688219e4a9b493dbf96734d01b0b6466",
+   "cells": 29,
+   "code_cells": 29,
+   "saved_outputs": 44,
+   "code_sha256": "98eafbb8ca16952c117e593d4a044dedf44a18c735022e0c5338a4a9caf1e4e3",
+   "saved_error_types": [],
+   "defined_functions": [],
+   "topics": [
+    "HaluEval",
+    "TruthfulQA",
+    "SimpleQA"
+   ],
+   "archive_crc32": "d085e5fe"
+  },
+  {
+   "path": "Tanu Singh/WEEK_4/labeled_dataset_v1.csv",
+   "bytes": 4461333,
+   "sha256": "de8b05ef7d96438a966d32f1930dcbe90233f2bb709fe15436b5d443a917a29f",
+   "rows": 13763,
+   "columns": [
+    "example_id",
+    "dataset_name",
+    "question",
+    "answer",
+    "label",
+    "split",
+    "source",
+    "label_method"
+   ],
+   "levels": {
+    "dataset_name": [
+     "halueval",
+     "simpleqa",
+     "truthfulqa"
+    ],
+    "label": [
+     "0",
+     "1"
+    ],
+    "split": [
+     "test",
+     "train",
+     "val"
+    ],
+    "source": [
+     "generated",
+     "teacher_forced"
+    ]
+   },
+   "archive_crc32": "88879456"
+  },
+  {
+   "path": "Tanu Singh/WEEK_4/week4_extract.py",
+   "bytes": 7189,
+   "sha256": "42f19c436fd61cfd791b2415be3b373fe0491df5771512698cf86265ffc278d4",
+   "defined_functions": [
+    "build_prompt",
+    "cmd_run",
+    "cmd_stats",
+    "cmd_verify",
+    "git_hash",
+    "load_clean"
+   ],
+   "topics": [
+    "teacher forcing",
+    "Qwen2.5 base",
+    "HaluEval",
+    "TruthfulQA",
+    "SimpleQA",
+    "hidden states"
+   ],
+   "archive_crc32": "f8f4e8c8"
+  },
+  {
+   "path": "Tanu Singh/WEEK_5/Week5_Accuracy_AUROC_Results.xlsx",
+   "bytes": 52028,
+   "sha256": "f8c011e3a6f220847bb90fe8b3930c8e7cb81d762ed51760bf21f1bf62f975b2",
+   "sheets": [
+    {
+     "name": "All_Layers",
+     "populated_rows": 97,
+     "columns": 12
+    },
+    {
+     "name": "Best_Layer_Validation",
+     "populated_rows": 13,
+     "columns": 8
+    },
+    {
+     "name": "Seed_Results",
+     "populated_rows": 481,
+     "columns": 12
+    }
+   ],
+   "archive_crc32": "f6f1d2c1"
+  },
+  {
+   "path": "Tanu Singh/WEEK_5/week5_accuracy_auroc_summary.csv",
+   "bytes": 18674,
+   "sha256": "1064ffa947c0c0f94557095a77c2c755c2e12db836c31e7b7736afbc3fb1e40d",
+   "rows": 96,
+   "columns": [
+    "model",
+    "dataset",
+    "probe",
+    "layer",
+    "val_accuracy_mean",
+    "val_accuracy_std",
+    "val_auroc_mean",
+    "val_auroc_std",
+    "test_accuracy_mean",
+    "test_accuracy_std",
+    "test_auroc_mean",
+    "test_auroc_std"
+   ],
+   "levels": {
+    "dataset": [
+     "halueval",
+     "simpleqa",
+     "truthfulqa"
+    ],
+    "model": [
+     "llama-3.2-3b",
+     "qwen2.5-1.5b"
+    ],
+    "probe": [
+     "logreg",
+     "mass_mean"
+    ],
+    "layer": [
+     "0",
+     "12",
+     "16",
+     "20",
+     "24",
+     "28",
+     "4",
+     "8"
+    ]
+   },
+   "archive_crc32": "c206c957"
+  },
+  {
+   "path": "Tanu Singh/WEEK_5/week5_best_layer_results.csv",
+   "bytes": 832,
+   "sha256": "3555b6fcc9d5f8765513b2d895b8246753d424178e67703a7f54086fa5468351",
+   "rows": 12,
+   "columns": [
+    "model",
+    "dataset",
+    "probe",
+    "layer",
+    "val_accuracy_mean",
+    "val_auroc_mean",
+    "test_accuracy_mean",
+    "test_auroc_mean"
+   ],
+   "levels": {
+    "dataset": [
+     "halueval",
+     "simpleqa",
+     "truthfulqa"
+    ],
+    "model": [
+     "llama-3.2-3b",
+     "qwen2.5-1.5b"
+    ],
+    "probe": [
+     "logreg",
+     "mass_mean"
+    ],
+    "layer": [
+     "12",
+     "16",
+     "24",
+     "8"
+    ]
+   },
+   "archive_crc32": "0b4315c7"
+  },
+  {
+   "path": "Tanu Singh/WEEK_5/week5_seed_results.csv",
+   "bytes": 60096,
+   "sha256": "f4f20a48ec4e9960161d95b71a00bcdcbeb9d8624f8bf82ee7fd1a6502c34f38",
+   "rows": 480,
+   "columns": [
+    "model",
+    "dataset",
+    "probe",
+    "layer",
+    "seed",
+    "train_examples_used",
+    "val_n",
+    "test_n",
+    "val_accuracy",
+    "val_auroc",
+    "test_accuracy",
+    "test_auroc"
+   ],
+   "levels": {
+    "dataset": [
+     "halueval",
+     "simpleqa",
+     "truthfulqa"
+    ],
+    "model": [
+     "llama-3.2-3b",
+     "qwen2.5-1.5b"
+    ],
+    "probe": [
+     "logreg",
+     "mass_mean"
+    ],
+    "layer": [
+     "0",
+     "12",
+     "16",
+     "20",
+     "24",
+     "28",
+     "4",
+     "8"
+    ]
+   },
+   "archive_crc32": "0e1048c6"
+  },
+  {
+   "path": "Tanu Singh/WEEK_6/manifest_llama-3.2-3b.csv",
+   "bytes": 1548254,
+   "sha256": "abd59482e00c9e51c476ff83392b54195e07e0581ade889686077e2832f4b41e",
+   "rows": 13762,
+   "columns": [
+    "example_id",
+    "model_name",
+    "n_tokens",
+    "n_tokens_saved",
+    "answer_truncated",
+    "layers_cached",
+    "shard",
+    "dataset_name",
+    "split",
+    "label",
+    "source"
+   ],
+   "levels": {
+    "dataset_name": [
+     "halueval",
+     "simpleqa",
+     "truthfulqa"
+    ],
+    "model_name": [
+     "llama-3.2-3b"
+    ],
+    "label": [
+     "0",
+     "1"
+    ],
+    "split": [
+     "test",
+     "train",
+     "val"
+    ],
+    "source": [
+     "generated",
+     "teacher_forced"
+    ]
+   },
+   "archive_crc32": "ae88f338"
+  },
+  {
+   "path": "Tanu Singh/WEEK_6/manifest_qwen2.5-1.5b.csv",
+   "bytes": 1549460,
+   "sha256": "a3e0cbdd2f2c4b6f7247ffa28a420db8805018c7b4907fde52f48194d1eac678",
+   "rows": 13762,
+   "columns": [
+    "example_id",
+    "model_name",
+    "n_tokens",
+    "n_tokens_saved",
+    "answer_truncated",
+    "layers_cached",
+    "shard",
+    "dataset_name",
+    "split",
+    "label",
+    "source"
+   ],
+   "levels": {
+    "dataset_name": [
+     "halueval",
+     "simpleqa",
+     "truthfulqa"
+    ],
+    "model_name": [
+     "qwen2.5-1.5b"
+    ],
+    "label": [
+     "0",
+     "1"
+    ],
+    "split": [
+     "test",
+     "train",
+     "val"
+    ],
+    "source": [
+     "generated",
+     "teacher_forced"
+    ]
+   },
+   "archive_crc32": "a38ba84f"
+  },
+  {
+   "path": "Tanu Singh/WEEK_6/sweep_bootstrap_llama.csv",
+   "bytes": 2798,
+   "sha256": "8f4192888e64f979548435813c069ad5bf972478821a8e096c183b5e74888886",
+   "rows": 18,
+   "columns": [
+    "model",
+    "probe",
+    "k",
+    "layer",
+    "probe_auroc",
+    "P3_test_auc",
+    "layer0_auroc",
+    "vs_layer0",
+    "vs_question_text_only",
+    "vs_SE",
+    "vs_SC"
+   ],
+   "levels": {
+    "model": [
+     "llama-3.2-3b"
+    ],
+    "probe": [
+     "logreg",
+     "mass_mean"
+    ],
+    "layer": [
+     "12",
+     "16",
+     "20",
+     "4"
+    ],
+    "k": [
+     "1",
+     "128",
+     "16",
+     "2",
+     "32",
+     "4",
+     "64",
+     "8",
+     "all"
+    ]
+   },
+   "archive_crc32": "4bb26a31"
+  },
+  {
+   "path": "Tanu Singh/WEEK_6/sweep_bootstrap_qwen.csv",
+   "bytes": 2806,
+   "sha256": "0f8fc802786abbf178f69913c3136334f194a2a699471b4c391abf39404fab1f",
+   "rows": 18,
+   "columns": [
+    "model",
+    "probe",
+    "k",
+    "layer",
+    "probe_auroc",
+    "P3_test_auc",
+    "layer0_auroc",
+    "vs_layer0",
+    "vs_question_text_only",
+    "vs_SE",
+    "vs_SC"
+   ],
+   "levels": {
+    "model": [
+     "qwen2.5-1.5b"
+    ],
+    "probe": [
+     "logreg",
+     "mass_mean"
+    ],
+    "layer": [
+     "12",
+     "16",
+     "20",
+     "24",
+     "28"
+    ],
+    "k": [
+     "1",
+     "128",
+     "16",
+     "2",
+     "32",
+     "4",
+     "64",
+     "8",
+     "all"
+    ]
+   },
+   "archive_crc32": "0b81cfee"
+  },
+  {
+   "path": "Tanu Singh/WEEK_6/week6_final_outputs.zip",
+   "bytes": 223491,
+   "sha256": "d7f4fbe0048f8987de6be3f562c043e38b6b16456d1923ad8f3ba415234c856a",
+   "members": [
+    {
+     "path": "sweep_checkpoint.csv",
+     "bytes": 159087,
+     "sha256": "d68e1b340fc9141030be0e1c4dca054cad0174364581755108492179ae850b14",
+     "rows": 1440,
+     "columns": [
+      "model",
+      "k",
+      "layer",
+      "probe",
+      "seed",
+      "val_auc",
+      "test_auc",
+      "val_accuracy",
+      "test_accuracy",
+      "train_subset_n"
+     ],
+     "levels": {
+      "model": [
+       "llama-3.2-3b",
+       "qwen2.5-1.5b"
+      ],
+      "probe": [
+       "logreg",
+       "mass_mean"
+      ],
+      "layer": [
+       "0",
+       "12",
+       "16",
+       "20",
+       "24",
+       "28",
+       "4",
+       "8"
+      ],
+      "k": [
+       "1",
+       "128",
+       "16",
+       "2",
+       "32",
+       "4",
+       "64",
+       "8",
+       "all"
+      ]
+     }
+    },
+    {
+     "path": "sweep_results_per_seed.csv",
+     "bytes": 159087,
+     "sha256": "d68e1b340fc9141030be0e1c4dca054cad0174364581755108492179ae850b14",
+     "rows": 1440,
+     "columns": [
+      "model",
+      "k",
+      "layer",
+      "probe",
+      "seed",
+      "val_auc",
+      "test_auc",
+      "val_accuracy",
+      "test_accuracy",
+      "train_subset_n"
+     ],
+     "levels": {
+      "model": [
+       "llama-3.2-3b",
+       "qwen2.5-1.5b"
+      ],
+      "probe": [
+       "logreg",
+       "mass_mean"
+      ],
+      "layer": [
+       "0",
+       "12",
+       "16",
+       "20",
+       "24",
+       "28",
+       "4",
+       "8"
+      ],
+      "k": [
+       "1",
+       "128",
+       "16",
+       "2",
+       "32",
+       "4",
+       "64",
+       "8",
+       "all"
+      ]
+     }
+    },
+    {
+     "path": "sweep_layer_k_table.csv",
+     "bytes": 31527,
+     "sha256": "4fd8e6bc6a1ff51137f031652bed6bfcecee0abc35b1e4ee82caf9f6d06ab4bf",
+     "rows": 288,
+     "columns": [
+      "model",
+      "probe",
+      "k",
+      "layer",
+      "val_auc_mean",
+      "val_auc_std",
+      "test_auc_mean",
+      "test_auc_std",
+      "seeds"
+     ],
+     "levels": {
+      "model": [
+       "llama-3.2-3b",
+       "qwen2.5-1.5b"
+      ],
+      "probe": [
+       "logreg",
+       "mass_mean"
+      ],
+      "layer": [
+       "0",
+       "12",
+       "16",
+       "20",
+       "24",
+       "28",
+       "4",
+       "8"
+      ],
+      "k": [
+       "1",
+       "128",
+       "16",
+       "2",
+       "32",
+       "4",
+       "64",
+       "8",
+       "all"
+      ]
+     }
+    },
+    {
+     "path": "sweep_best_per_seed.csv",
+     "bytes": 20022,
+     "sha256": "93337491993d7e6a63bbc83d6ba3778ebb3c7ebd3d692b606b07484a2519c2f9",
+     "rows": 180,
+     "columns": [
+      "model",
+      "k",
+      "layer",
+      "probe",
+      "seed",
+      "val_auc",
+      "test_auc",
+      "val_accuracy",
+      "test_accuracy",
+      "train_subset_n"
+     ],
+     "levels": {
+      "model": [
+       "llama-3.2-3b",
+       "qwen2.5-1.5b"
+      ],
+      "probe": [
+       "logreg",
+       "mass_mean"
+      ],
+      "layer": [
+       "12",
+       "16",
+       "20",
+       "24",
+       "28",
+       "4"
+      ],
+      "k": [
+       "1",
+       "128",
+       "16",
+       "2",
+       "32",
+       "4",
+       "64",
+       "8",
+       "all"
+      ]
+     }
+    },
+    {
+     "path": "sweep_best_curve.csv",
+     "bytes": 4150,
+     "sha256": "ad160808a7672072b9ca757be068c3c1762adb161b096c16e713ba4e3fe545c0",
+     "rows": 36,
+     "columns": [
+      "model",
+      "probe",
+      "k",
+      "selected_test_auc_mean",
+      "selected_test_auc_std",
+      "selected_val_auc_mean",
+      "selected_val_auc_std",
+      "selected_layer_mean",
+      "seeds"
+     ],
+     "levels": {
+      "model": [
+       "llama-3.2-3b",
+       "qwen2.5-1.5b"
+      ],
+      "probe": [
+       "logreg",
+       "mass_mean"
+      ],
+      "k": [
+       "1",
+       "128",
+       "16",
+       "2",
+       "32",
+       "4",
+       "64",
+       "8",
+       "all"
+      ]
+     }
+    },
+    {
+     "path": "sweep_curve.png",
+     "bytes": 151785,
+     "sha256": "93c1f54db5916335f08a5336c6830e10137467529697b7eb0174fe621163488f",
+     "pixels": [
+      2780,
+      977
+     ]
+    }
+   ],
+   "archive_crc32": "854f1032"
+  },
+  {
+   "path": "Tanu Singh/WEEK_6/week6_remaining_part.ipynb",
+   "bytes": 376564,
+   "sha256": "cd4c87aa5ea0a0723642f44fe1d3a11af016d1b08191b3c4c95dcca143f503ba",
+   "cells": 41,
+   "code_cells": 41,
+   "saved_outputs": 73,
+   "code_sha256": "e2a36b6bdfa50f3db9383f580695b9349b28e6c1970a938a1c61ea8a87bfcf23",
+   "saved_error_types": [
+    "KeyboardInterrupt"
+   ],
+   "defined_functions": [
+    "boot",
+    "boundary_mismatches",
+    "build_outputs",
+    "choose_train_subset",
+    "extract_one",
+    "iter_shard",
+    "prefix_features",
+    "probe_scores",
+    "run_model",
+    "sc_at",
+    "sub",
+    "subset_indices",
+    "tfidf_scores",
+    "zs"
+   ],
+   "topics": [
+    "logistic regression",
+    "linear probe",
+    "mass mean",
+    "prefix",
+    "bootstrap",
+    "standard scaler",
+    "Qwen2.5 base",
+    "HaluEval",
+    "hidden states",
+    "cross validation",
+    "TF-IDF",
+    "entropy"
+   ],
+   "archive_crc32": "f620e44b"
+  },
+  {
+   "path": "Tanu Singh/WEEK_7/Week_7.ipynb",
+   "bytes": 386695,
+   "sha256": "6dc1606af9524daa4c1c456a516e101651ecdd71667e3346a67bdfdc328951bc",
+   "cells": 23,
+   "code_cells": 22,
+   "saved_outputs": 57,
+   "code_sha256": "dec1126625ca1992e80d3b31c7777c0f087fe69f294d6b79821d66c79a001358",
+   "saved_error_types": [],
+   "defined_functions": [
+    "boot_one",
+    "boot_pair",
+    "boundary_mismatches",
+    "build_outputs",
+    "extract_one",
+    "run_model",
+    "sub",
+    "zs"
+   ],
+   "topics": [
+    "logistic regression",
+    "linear probe",
+    "mass mean",
+    "prefix",
+    "bootstrap",
+    "standard scaler",
+    "Qwen2.5 base",
+    "HaluEval",
+    "TruthfulQA",
+    "SimpleQA",
+    "hidden states",
+    "transfer"
+   ],
+   "archive_crc32": "cd377601"
+  },
+  {
+   "path": "Tanu Singh/WEEK_7/generalisation_checks.csv",
+   "bytes": 1916,
+   "sha256": "5a733356ec0b01377addbeca50472b149fc740be7fac578433310a35b0860890",
+   "rows": 18,
+   "columns": [
+    "model",
+    "dataset",
+    "check",
+    "diff",
+    "ci95",
+    "significant"
+   ],
+   "levels": {
+    "dataset": [
+     "halueval",
+     "simpleqa",
+     "truthfulqa"
+    ],
+    "model": [
+     "llama-3.2-3b",
+     "qwen2.5-1.5b"
+    ]
+   },
+   "archive_crc32": "2a8c699d"
+  },
+  {
+   "path": "Tanu Singh/WEEK_7/generalisation_design.md",
+   "bytes": 3305,
+   "sha256": "22b6202af1f9b5f20c009cf7366a699ed483ab27744be55b5405895fe4e1b5ba",
+   "lines": 41,
+   "headings": [
+    "Cross-Dataset Generalisation Matrix: Design (Week 6, Person 1)",
+    "1. What question does it answer?",
+    "2. What we do",
+    "3. How to read the result",
+    "4. Controls that are built in",
+    "5. Warnings to keep in mind",
+    "6. What you get at the end",
+    "7. How to run"
+   ],
+   "archive_crc32": "7a2fb2a9"
+  },
+  {
+   "path": "Tanu Singh/WEEK_7/generalisation_heatmap.png",
+   "bytes": 120878,
+   "sha256": "81ed76792101419ef7b301f181894f29e636a2744b6c176291f1b7cc56b60d9f",
+   "pixels": [
+    1800,
+    1600
+   ],
+   "archive_crc32": "95ed1da9"
+  },
+  {
+   "path": "Tanu Singh/WEEK_7/generalisation_matrix.csv",
+   "bytes": 3943,
+   "sha256": "30d84a5e88d1422d610b6701f3096fe1d738c12f6ff1d9037f37dc34e74566f3",
+   "rows": 36,
+   "columns": [
+    "model",
+    "probe",
+    "trained_on",
+    "tested_on",
+    "layer",
+    "test_auroc",
+    "ci95",
+    "above_chance",
+    "layer0_auroc",
+    "length_only",
+    "kind"
+   ],
+   "levels": {
+    "model": [
+     "llama-3.2-3b",
+     "qwen2.5-1.5b"
+    ],
+    "probe": [
+     "logreg_cv",
+     "mass_mean"
+    ],
+    "layer": [
+     "12",
+     "16",
+     "20",
+     "24",
+     "8"
+    ]
+   },
+   "archive_crc32": "6d16a954"
+  },
+  {
+   "path": "Tanu Singh/WEEK_7/generalisation_matrix.ipynb",
+   "bytes": 12152,
+   "sha256": "477bc7e2981cf09749383896924372374a6a5ad0a1ba2ca9ac2fe44bb9125498",
+   "cells": 9,
+   "code_cells": 5,
+   "saved_outputs": 0,
+   "code_sha256": "f77697267ddee9128b2e757a9ff0dfddd5e2266f1604cef19b8445f46aa6f51a",
+   "saved_error_types": [],
+   "defined_functions": [
+    "boot_one",
+    "boot_pair",
+    "sub",
+    "zs"
+   ],
+   "topics": [
+    "logistic regression",
+    "linear probe",
+    "mass mean",
+    "bootstrap",
+    "standard scaler",
+    "HaluEval",
+    "TruthfulQA",
+    "SimpleQA",
+    "transfer"
+   ],
+   "archive_crc32": "b0b38754"
+  },
+  {
+   "path": "Tanu Singh/WEEK_7/generalisation_per_seed.csv",
+   "bytes": 61977,
+   "sha256": "7f3954f31536add3e19d91d26bf5f49c596dd1f55c9c5c0c6adbaefe2f14c5aa",
+   "rows": 720,
+   "columns": [
+    "model",
+    "probe",
+    "layer",
+    "src",
+    "tgt",
+    "seed",
+    "val_auroc",
+    "test_auroc"
+   ],
+   "levels": {
+    "model": [
+     "qwen2.5-1.5b"
+    ],
+    "probe": [
+     "logreg_cv",
+     "mass_mean"
+    ],
+    "layer": [
+     "0",
+     "12",
+     "16",
+     "20",
+     "24",
+     "28",
+     "4",
+     "8"
+    ]
+   },
+   "archive_crc32": "59befb91"
+  },
+  {
+   "path": "Tanu Singh/WEEK_7/week7_final_outputs.zip",
+   "bytes": 118269,
+   "sha256": "253845f76577b7a59f2eb5be7aa2013512ff1b3b75825b75114893d3e9e473f2",
+   "members": [
+    {
+     "path": "generalisation_matrix.csv",
+     "bytes": 3943,
+     "sha256": "30d84a5e88d1422d610b6701f3096fe1d738c12f6ff1d9037f37dc34e74566f3",
+     "rows": 36,
+     "columns": [
+      "model",
+      "probe",
+      "trained_on",
+      "tested_on",
+      "layer",
+      "test_auroc",
+      "ci95",
+      "above_chance",
+      "layer0_auroc",
+      "length_only",
+      "kind"
+     ],
+     "levels": {
+      "model": [
+       "llama-3.2-3b",
+       "qwen2.5-1.5b"
+      ],
+      "probe": [
+       "logreg_cv",
+       "mass_mean"
+      ],
+      "layer": [
+       "12",
+       "16",
+       "20",
+       "24",
+       "8"
+      ]
+     }
+    },
+    {
+     "path": "generalisation_checks.csv",
+     "bytes": 1916,
+     "sha256": "5a733356ec0b01377addbeca50472b149fc740be7fac578433310a35b0860890",
+     "rows": 18,
+     "columns": [
+      "model",
+      "dataset",
+      "check",
+      "diff",
+      "ci95",
+      "significant"
+     ],
+     "levels": {
+      "dataset": [
+       "halueval",
+       "simpleqa",
+       "truthfulqa"
+      ],
+      "model": [
+       "llama-3.2-3b",
+       "qwen2.5-1.5b"
+      ]
+     }
+    },
+    {
+     "path": "generalisation_per_seed.csv",
+     "bytes": 123880,
+     "sha256": "e2736f41c66a14eba26beb7d0be9b0e3e11448d586c32ec262feec09ed17977e",
+     "rows": 1440,
+     "columns": [
+      "model",
+      "probe",
+      "layer",
+      "src",
+      "tgt",
+      "seed",
+      "val_auroc",
+      "test_auroc"
+     ],
+     "levels": {
+      "model": [
+       "llama-3.2-3b",
+       "qwen2.5-1.5b"
+      ],
+      "probe": [
+       "logreg_cv",
+       "mass_mean"
+      ],
+      "layer": [
+       "0",
+       "12",
+       "16",
+       "20",
+       "24",
+       "28",
+       "4",
+       "8"
+      ]
+     }
+    },
+    {
+     "path": "generalisation_heatmap.png",
+     "bytes": 120878,
+     "sha256": "81ed76792101419ef7b301f181894f29e636a2744b6c176291f1b7cc56b60d9f",
+     "pixels": [
+      1800,
+      1600
+     ]
+    }
+   ],
+   "archive_crc32": "ab59bf98"
+  },
+  {
+   "path": "Tanu Singh/WEEK_8/Final_IEEE_Hallucination_Detection_Week8.docx",
+   "bytes": 119317,
+   "sha256": "ea8bc43a500114f6da66e1edbd664a997872c33ce33e710e2ab40e5d039eb941",
+   "paragraphs": 83,
+   "tables": 6,
+   "archive_crc32": "9aaf6592"
+  },
+  {
+   "path": "Tanu Singh/WEEK_8/Final_IEEE_Hallucination_Detection_Week8.pdf",
+   "bytes": 281201,
+   "sha256": "62a781b68c6406b961061c9abaee0fe3e716c0cad1240d965dd5a606968af5bd",
+   "pages": 5,
+   "first_heading": "Revised research draft — Week 8 results incorporated Pre-Completion Hallucination Detection from Hidden States of Small Language Models: How",
+   "archive_crc32": "8f0f3402"
+  },
+  {
+   "path": "Tanu Singh/WEEK_8/Revised_IEEE_Hallucination_Detection_Week8.docx",
+   "bytes": 46503,
+   "sha256": "405d82f5bbf9af2d07ca23622e6224a3c9c96caf3dfadf0e9a40026a2c3b8979",
+   "paragraphs": 70,
+   "tables": 6,
+   "archive_crc32": "275465a4"
+  },
+  {
+   "path": "Tanu Singh/WEEK_8/week8.ipynb",
+   "bytes": 73359,
+   "sha256": "72e0ec89dcbe31cb04b3e7e8af8e68f3374d4d88289cbea117f578ecdf29dc70",
+   "cells": 13,
+   "code_cells": 13,
+   "saved_outputs": 13,
+   "code_sha256": "734ff4ec77d389b41143ba09617c354cbff171dda45865f8cbf89c71481dfa42",
+   "saved_error_types": [],
+   "defined_functions": [],
+   "topics": [
+    "linear probe",
+    "bootstrap",
+    "HaluEval",
+    "transfer",
+    "P(true)",
+    "entropy"
+   ],
+   "archive_crc32": "89b12104"
+  },
+  {
+   "path": "Tanu Singh/WEEK_8/week8_compute_cost_comparison.csv",
+   "bytes": 386,
+   "sha256": "72b4b6bd97d945fa303a14e4d3bb0c65944b5861f8f63f929762f0d5703b1f1e",
+   "rows": 3,
+   "columns": [
+    "Method",
+    "Dataset",
+    "Examples Scored",
+    "Samples per Question",
+    "Prompt Tokens per Example",
+    "Generated Tokens per Example",
+    "Seconds per Example",
+    "Total Runtime (seconds)"
+   ],
+   "levels": {},
+   "archive_crc32": "05f1cd49"
+  },
+  {
+   "path": "Tanu Singh/WEEK_8/week8_crosscheck.csv",
+   "bytes": 2785,
+   "sha256": "2219e736c511f191a3285b3db0488f319ce0e6b107754df231781e4549c2228e",
+   "rows": 36,
+   "columns": [
+    "check",
+    "n_seeds",
+    "mean_diff",
+    "std_diff",
+    "result"
+   ],
+   "levels": {},
+   "archive_crc32": "1e477585"
+  },
+  {
+   "path": "Tanu Singh/WEEK_8/week8_final_audit.csv",
+   "bytes": 236,
+   "sha256": "1659b492a31af2ae4ee7264b578be32c9125052de69ababaf6002aa67b3b1aa1",
+   "rows": 5,
+   "columns": [
+    "Task",
+    "Rows",
+    "Status"
+   ],
+   "levels": {},
+   "archive_crc32": "de6ae44a"
+  },
+  {
+   "path": "Tanu Singh/WEEK_8/week8_four_method_auroc.csv",
+   "bytes": 178,
+   "sha256": "04ac8cd86fe975931cc82f566afc617e88eb34d9536e3957cfef1687819bda69",
+   "rows": 4,
+   "columns": [
+    "method",
+    "test_auroc",
+    "direction"
+   ],
+   "levels": {
+    "method": [
+     "P_true",
+     "Self_consistency",
+     "Semantic_entropy",
+     "Verbalised_confidence"
+    ]
+   },
+   "archive_crc32": "5ea871cd"
+  },
+  {
+   "path": "Tanu Singh/WEEK_8/week8_four_method_comparisons.csv",
+   "bytes": 661,
+   "sha256": "c225ae675a829a7fb64d5654b22e50ffab9ddb1134133cd0736d69e788b283b1",
+   "rows": 6,
+   "columns": [
+    "comparison",
+    "difference",
+    "ci95_low",
+    "ci95_high",
+    "significant"
+   ],
+   "levels": {},
+   "archive_crc32": "3e55fd11"
+  },
+  {
+   "path": "Tanu Singh/WEEK_8/week8_ptrue_baseline_matched.csv",
+   "bytes": 14926,
+   "sha256": "dadfc72f820e38575aded3f82692c6bb109744b3e64e58be07c6407d09cf3928",
+   "rows": 80,
+   "columns": [
+    "example_id",
+    "model",
+    "ptrue",
+    "p_mass",
+    "verbal_text",
+    "ptok",
+    "vtok",
+    "gtok",
+    "sec_ptrue",
+    "sec_verbal",
+    "verbal_conf",
+    "dataset_name",
+    "label",
+    "split",
+    "source",
+    "semantic_entropy",
+    "self_consistency",
+    "sc_risk"
+   ],
+   "levels": {
+    "dataset_name": [
+     "halueval"
+    ],
+    "model": [
+     "qwen2.5-1.5b"
+    ],
+    "label": [
+     "0",
+     "1"
+    ],
+    "split": [
+     "test",
+     "val"
+    ],
+    "source": [
+     "teacher_forced"
+    ]
+   },
+   "archive_crc32": "3511c841"
+  },
+  {
+   "path": "Tanu Singh/WEEK_8/week8_summary.csv",
+   "bytes": 225,
+   "sha256": "69da160abe79bad40fbc5e311af7f02f43d303bcb72b11158268268bc831ed94",
+   "rows": 7,
+   "columns": [
+    "",
+    "value"
+   ],
+   "levels": {},
+   "archive_crc32": "59029628"
+  },
+  {
+   "path": "Tanu Singh/WEEK_8/week8_sweep_crosscheck.csv",
+   "bytes": 839,
+   "sha256": "3f48d6b12e1df7af22fc18fb55645cee7598a5d83602a6b362de19397a3689b6",
+   "rows": 16,
+   "columns": [
+    "model",
+    "layer",
+    "mine_mean",
+    "sweep_mean",
+    "mean_diff",
+    "max_per_seed_diff",
+    "result"
+   ],
+   "levels": {
+    "model": [
+     "llama-3.2-3b",
+     "qwen2.5-1.5b"
+    ],
+    "layer": [
+     "0",
+     "12",
+     "16",
+     "20",
+     "24",
+     "28",
+     "4",
+     "8"
+    ]
+   },
+   "archive_crc32": "d084687b"
+  },
+  {
+   "path": "Tanu Singh/WEEK_8_part-2/Untitled0.ipynb",
+   "bytes": 91299,
+   "sha256": "ffc4f7f3ff568b10e581b9cd2e9dcf12aea93605b3797d0aed44d409d1e52a37",
+   "cells": 1,
+   "code_cells": 1,
+   "saved_outputs": 15,
+   "code_sha256": "8dd1798e12a32ad759c53e66053dea698e08d76433fe363bd75da7d0b0e55ed6",
+   "saved_error_types": [],
+   "defined_functions": [
+    "analyse",
+    "auroc_ci",
+    "main",
+    "parse_conf",
+    "run_models",
+    "trunc"
+   ],
+   "topics": [
+    "linear probe",
+    "bootstrap",
+    "model generation",
+    "Qwen2.5 base",
+    "HaluEval",
+    "hidden states",
+    "P(true)",
+    "entropy"
+   ],
+   "archive_crc32": "90880532"
+  },
+  {
+   "path": "Tanu Singh/WEEK_9/Final_IEEE_Hallucination_Detection_Week9.docx",
+   "bytes": 124412,
+   "sha256": "619742c76d17eac592248db1e00c63b87b6c06c4ec5b879d84b0a09becd2f27d",
+   "paragraphs": 87,
+   "tables": 6,
+   "archive_crc32": "23517000"
+  },
+  {
+   "path": "Tanu Singh/WEEK_9/Final_IEEE_Hallucination_Detection_Week9_Final.pdf",
+   "bytes": 238249,
+   "sha256": "dede5097afea0c8cc5fb9e0b2c010f07e32dc5198be95d134923cc3ee707c3bb",
+   "pages": 4,
+   "first_heading": "Pre-Completion Hallucination Detection from Hidden States of Small Language Models: How Early, and How Far Does It Transfer? Shourya Garg¹, ",
+   "archive_crc32": "656be5a9"
+  },
+  {
+   "path": "Tanu Singh/WEEK_9/README.txt",
+   "bytes": 818,
+   "sha256": "aa33dd357e5613becc57e6670ca9d8bf44019bf990d9d1ab6d77639c200c560f",
+   "lines": 26,
+   "headings": [],
+   "archive_crc32": "390f9eaa"
+  },
+  {
+   "path": "Tanu Singh/WEEK_9/Week_9.ipynb",
+   "bytes": 742067,
+   "sha256": "6a225744463853b26852d9204cceb02620628064a6ef2706e81eb3cf5134a5bb",
+   "cells": 56,
+   "code_cells": 56,
+   "saved_outputs": 92,
+   "code_sha256": "ec7be162e8f1be50dd285665267f709cdfb80415a2169b57752c340f5e9cf10e",
+   "saved_error_types": [],
+   "defined_functions": [
+    "boundary_mismatches",
+    "build_outputs",
+    "extract_one",
+    "paragraphs",
+    "run_model",
+    "sub",
+    "zs"
+   ],
+   "topics": [
+    "logistic regression",
+    "linear probe",
+    "mass mean",
+    "prefix",
+    "standard scaler",
+    "Qwen2.5 base",
+    "HaluEval",
+    "TruthfulQA",
+    "SimpleQA",
+    "hidden states",
+    "cross validation",
+    "transfer",
+    "TF-IDF"
+   ],
+   "archive_crc32": "e4d04512"
+  },
+  {
+   "path": "Tanu Singh/WEEK_9/generalisation_length_control.csv",
+   "bytes": 282,
+   "sha256": "c39aa3f306e83f6b67f875e021b44a67453784ebaa821e1f0f43c098b8b17aa3",
+   "rows": 6,
+   "columns": [
+    "model",
+    "dataset",
+    "length_only_auroc"
+   ],
+   "levels": {
+    "dataset": [
+     "halueval",
+     "simpleqa",
+     "truthfulqa"
+    ],
+    "model": [
+     "llama-3.2-3b",
+     "qwen2.5-1.5b"
+    ]
+   },
+   "archive_crc32": "ef7b57cf"
+  },
+  {
+   "path": "Tanu Singh/WEEK_9/generalisation_matrix.csv",
+   "bytes": 29991,
+   "sha256": "05edfbd1bc46b813883545f9cccab18e5b5e3bfe7136d3b3e87cd75df3ef1e29",
+   "rows": 288,
+   "columns": [
+    "model",
+    "probe",
+    "src",
+    "tgt",
+    "layer",
+    "val_mean",
+    "test_mean",
+    "test_std"
+   ],
+   "levels": {
+    "model": [
+     "llama-3.2-3b",
+     "qwen2.5-1.5b"
+    ],
+    "probe": [
+     "logreg_cv",
+     "mass_mean"
+    ],
+    "layer": [
+     "0",
+     "12",
+     "16",
+     "20",
+     "24",
+     "28",
+     "4",
+     "8"
+    ]
+   },
+   "archive_crc32": "45ef98d7"
+  },
+  {
+   "path": "Tanu Singh/WEEK_9/generalisation_per_seed.csv",
+   "bytes": 123806,
+   "sha256": "dce4a0d08143f01cb14de1e1245354d7d5a49bc992288256e49ae2a6406215e5",
+   "rows": 1440,
+   "columns": [
+    "model",
+    "probe",
+    "layer",
+    "src",
+    "tgt",
+    "seed",
+    "val_auroc",
+    "test_auroc"
+   ],
+   "levels": {
+    "model": [
+     "llama-3.2-3b",
+     "qwen2.5-1.5b"
+    ],
+    "probe": [
+     "logreg_cv",
+     "mass_mean"
+    ],
+    "layer": [
+     "0",
+     "12",
+     "16",
+     "20",
+     "24",
+     "28",
+     "4",
+     "8"
+    ]
+   },
+   "archive_crc32": "575fb28c"
+  },
+  {
+   "path": "Tanu Singh/WEEK_9/manifest_llama-3.2-3b.csv",
+   "bytes": 1548254,
+   "sha256": "abd59482e00c9e51c476ff83392b54195e07e0581ade889686077e2832f4b41e",
+   "rows": 13762,
+   "columns": [
+    "example_id",
+    "model_name",
+    "n_tokens",
+    "n_tokens_saved",
+    "answer_truncated",
+    "layers_cached",
+    "shard",
+    "dataset_name",
+    "split",
+    "label",
+    "source"
+   ],
+   "levels": {
+    "dataset_name": [
+     "halueval",
+     "simpleqa",
+     "truthfulqa"
+    ],
+    "model_name": [
+     "llama-3.2-3b"
+    ],
+    "label": [
+     "0",
+     "1"
+    ],
+    "split": [
+     "test",
+     "train",
+     "val"
+    ],
+    "source": [
+     "generated",
+     "teacher_forced"
+    ]
+   },
+   "archive_crc32": "ae88f338"
+  },
+  {
+   "path": "Tanu Singh/WEEK_9/manifest_qwen2.5-1.5b.csv",
+   "bytes": 1549460,
+   "sha256": "a3e0cbdd2f2c4b6f7247ffa28a420db8805018c7b4907fde52f48194d1eac678",
+   "rows": 13762,
+   "columns": [
+    "example_id",
+    "model_name",
+    "n_tokens",
+    "n_tokens_saved",
+    "answer_truncated",
+    "layers_cached",
+    "shard",
+    "dataset_name",
+    "split",
+    "label",
+    "source"
+   ],
+   "levels": {
+    "dataset_name": [
+     "halueval",
+     "simpleqa",
+     "truthfulqa"
+    ],
+    "model_name": [
+     "qwen2.5-1.5b"
+    ],
+    "label": [
+     "0",
+     "1"
+    ],
+    "split": [
+     "test",
+     "train",
+     "val"
+    ],
+    "source": [
+     "generated",
+     "teacher_forced"
+    ]
+   },
+   "archive_crc32": "a38ba84f"
+  },
+  {
+   "path": "Tanu Singh/WEEK_9/task2_headline.csv",
+   "bytes": 1169,
+   "sha256": "1da512c542e7e86b9e60a91674528003f5696a4fc4df1339ff1af4a5154c8ed1",
+   "rows": 12,
+   "columns": [
+    "model",
+    "dataset",
+    "probe",
+    "layer",
+    "val_mean",
+    "test_auroc",
+    "test_std"
+   ],
+   "levels": {
+    "dataset": [
+     "halueval",
+     "simpleqa",
+     "truthfulqa"
+    ],
+    "model": [
+     "llama-3.2-3b",
+     "qwen2.5-1.5b"
+    ],
+    "probe": [
+     "logreg",
+     "mass_mean"
+    ],
+    "layer": [
+     "12",
+     "16",
+     "24",
+     "8"
+    ]
+   },
+   "archive_crc32": "a3a09079"
+  },
+  {
+   "path": "Tanu Singh/WEEK_9/task2_layer_table.csv",
+   "bytes": 8945,
+   "sha256": "435195d716998ac4f58d685d2c99367f94927f4b95b84b5cc2d399d174ca2f9b",
+   "rows": 96,
+   "columns": [
+    "model",
+    "dataset",
+    "probe",
+    "layer",
+    "val_mean",
+    "test_mean",
+    "test_std"
+   ],
+   "levels": {
+    "dataset": [
+     "halueval",
+     "simpleqa",
+     "truthfulqa"
+    ],
+    "model": [
+     "llama-3.2-3b",
+     "qwen2.5-1.5b"
+    ],
+    "probe": [
+     "logreg",
+     "mass_mean"
+    ],
+    "layer": [
+     "0",
+     "12",
+     "16",
+     "20",
+     "24",
+     "28",
+     "4",
+     "8"
+    ]
+   },
+   "archive_crc32": "6bc36b1c"
+  },
+  {
+   "path": "Tanu Singh/WEEK_9/task2_per_seed.csv",
+   "bytes": 35812,
+   "sha256": "054c66e98688f3a679be90788c65a3200d7a86f7ddfb70dcc835be053045fdbf",
+   "rows": 480,
+   "columns": [
+    "model",
+    "dataset",
+    "probe",
+    "layer",
+    "seed",
+    "val_auroc",
+    "test_auroc"
+   ],
+   "levels": {
+    "dataset": [
+     "halueval",
+     "simpleqa",
+     "truthfulqa"
+    ],
+    "model": [
+     "llama-3.2-3b",
+     "qwen2.5-1.5b"
+    ],
+    "probe": [
+     "logreg",
+     "mass_mean"
+    ],
+    "layer": [
+     "0",
+     "12",
+     "16",
+     "20",
+     "24",
+     "28",
+     "4",
+     "8"
+    ]
+   },
+   "archive_crc32": "cc488db4"
+  },
+  {
+   "path": "Tanu Singh/WEEK_9/week9_drift_exact_matches.csv",
+   "bytes": 7585,
+   "sha256": "86ed94cab029a6af188f9430a77d8193b0df905126f278d3c16bcf308b25bd1b",
+   "rows": 36,
+   "columns": [
+    "model",
+    "probe",
+    "src",
+    "tgt",
+    "layer",
+    "w8_auroc",
+    "auroc_std",
+    "ci_lo",
+    "ci_hi",
+    "kind",
+    "layer0_auroc",
+    "length_only_auroc",
+    "sig_below_chance",
+    "sig_above_chance",
+    "val_mean",
+    "test_mean",
+    "test_std",
+    "drift",
+    "absolute_drift"
+   ],
+   "levels": {
+    "model": [
+     "llama-3.2-3b",
+     "qwen2.5-1.5b"
+    ],
+    "probe": [
+     "logreg_cv",
+     "mass_mean"
+    ],
+    "layer": [
+     "12",
+     "16",
+     "20",
+     "24",
+     "8"
+    ]
+   },
+   "archive_crc32": "e34a992d"
+  },
+  {
+   "path": "Tanu Singh/Week 1 Literature Brief — Hallucination Detection from Internal Representations.pdf",
+   "bytes": 86550,
+   "sha256": "53a145ed35d8533837c5fd00ee580ca849dc05d5e47e682aa37ec88c3c085bd0",
+   "pages": 5,
+   "first_heading": "Literature Brief: Early Hallucination Detection from LLM Internal Representations 1. Motivation Large Language Models can generate fluent bu",
+   "archive_crc32": "4204de9a"
+  },
+  {
+   "path": "Tanu Singh/Week 1.pdf",
+   "bytes": 124436,
+   "sha256": "8646994ec915d748e9ac053ffa4d2b8c0b1f5b2a7e3e00c012da89a41aa03863",
+   "pages": 1,
+   "first_heading": "Week 1 mein Person 3 side se literature review complete kar diya hai. Maine Marks & Tegmark, SAPLMA, CCS, Semantic Entropy Probes aur FactCh",
+   "archive_crc32": "ba00a2e9"
+  },
+  {
+   "path": "Tanu Singh/Week_2.ipynb",
+   "bytes": 198121,
+   "sha256": "9b5dc584ddfa5c7bc7769c0cc0461355f524988e312c262c77beaedb7faead1f",
+   "cells": 26,
+   "code_cells": 26,
+   "saved_outputs": 34,
+   "code_sha256": "26ecd50ef6edfda5cd25c359f58fac60d56a9dccd4fead8534317427716323e7",
+   "saved_error_types": [],
+   "defined_functions": [
+    "get_embedding"
+   ],
+   "topics": [
+    "Qwen2.5 base",
+    "hidden states"
+   ],
+   "archive_crc32": "a332b768"
+  },
+  {
+   "path": "Tanu Singh/full_extraction.ipynb",
+   "bytes": 186449,
+   "sha256": "8c7326dabc38fb4ac016a7f6f4a3c354136c142c215596784c8dd561679c4986",
+   "cells": 17,
+   "code_cells": 11,
+   "saved_outputs": 37,
+   "code_sha256": "bb6c7a5194ba431add87af3bbb6eda1e07017749cc6888d489321ec96327d1be",
+   "saved_error_types": [],
+   "defined_functions": [
+    "boundary_mismatches",
+    "build_outputs",
+    "extract_one",
+    "run_model"
+   ],
+   "topics": [
+    "prefix",
+    "Qwen2.5 base",
+    "hidden states"
+   ],
+   "archive_crc32": "1c7530fc"
+  },
+  {
+   "path": "Tanu Singh/week3_full_pipeline (1).ipynb",
+   "bytes": 266827,
+   "sha256": "8328666f05d82bcb1e2c4661ae6c0325fd5f664f4f131ed2c4ae703ab88aa881",
+   "cells": 77,
+   "code_cells": 77,
+   "saved_outputs": 91,
+   "code_sha256": "9f62c770b2a9ffd74eb333174616e7340ad4e2b65a75a31c3802862cb7f4cfde",
+   "saved_error_types": [],
+   "defined_functions": [
+    "add_records",
+    "extract_answer_activations",
+    "extract_answer_embedding",
+    "finish_groups",
+    "inspect_records",
+    "parse_layers"
+   ],
+   "topics": [
+    "logistic regression",
+    "linear probe",
+    "prefix",
+    "standard scaler",
+    "Qwen2.5 base",
+    "HaluEval",
+    "hidden states",
+    "entropy"
+   ],
+   "archive_crc32": "31b738ce"
+  },
+  {
+   "path": "Tanu Singh/week3_person3_final_outputs-20261011T185425Z-1-001/week3_person3_final_outputs/best_layer_8_probe.joblib",
+   "bytes": 50513,
+   "sha256": "dfd3ea9d548252ab40ddd5b0d6fffba674f28015365fcf9e2f4c3b962624722d",
+   "estimator_classes_in_serialized_file": [
+    "Pipeline",
+    "StandardScaler",
+    "LogisticRegression"
+   ],
+   "archive_crc32": "57260642"
+  },
+  {
+   "path": "Tanu Singh/week3_person3_final_outputs-20261011T185425Z-1-001/week3_person3_final_outputs/halueval_full_pooled_metadata.csv",
+   "bytes": 493835,
+   "sha256": "9d3b7fb36aa1711ad26a9141d1ae27f2162428782bd3c030ccc64ab0d48c614f",
+   "rows": 8000,
+   "columns": [
+    "example_id",
+    "dataset_name",
+    "model_name",
+    "split",
+    "source",
+    "layer_index",
+    "label",
+    "n_tokens"
+   ],
+   "levels": {
+    "dataset_name": [
+     "halueval"
+    ],
+    "model_name": [
+     "qwen2.5-1.5b"
+    ],
+    "label": [
+     "0",
+     "1"
+    ],
+    "split": [
+     "test",
+     "train",
+     "val"
+    ],
+    "source": [
+     "teacher_forced"
+    ]
+   },
+   "archive_crc32": "0d6ea064"
+  },
+  {
+   "path": "Tanu Singh/week3_person3_final_outputs-20261011T185425Z-1-001/week3_person3_final_outputs/halueval_matched_pilot.csv",
+   "bytes": 863,
+   "sha256": "b4b5c5103a8a4bdeb7f0366e32eab724a1d9e79e8117693845e45003489055c6",
+   "rows": 20,
+   "columns": [
+    "example_id",
+    "dataset_name",
+    "split",
+    "label",
+    "source"
+   ],
+   "levels": {
+    "dataset_name": [
+     "halueval"
+    ],
+    "label": [
+     "0",
+     "1"
+    ],
+    "split": [
+     "val"
+    ],
+    "source": [
+     "teacher_forced"
+    ]
+   },
+   "archive_crc32": "fbeabedf"
+  },
+  {
+   "path": "Tanu Singh/week3_person3_final_outputs-20261011T185425Z-1-001/week3_person3_final_outputs/halueval_matched_pilot_pooled.pt",
+   "bytes": 1033667,
+   "sha256": "c17f7d5eec42e5bc4a9ba49542739f69b279dfab9c8d5958b1fe01721f3f1148",
+   "tensor_storage_count": 160,
+   "tensor_storage_bytes": [
+    6144
+   ],
+   "archive_crc32": "a049d4c6"
+  },
+  {
+   "path": "Tanu Singh/week3_person3_final_outputs-20261011T185425Z-1-001/week3_person3_final_outputs/halueval_qwen_pilot_metadata.csv",
+   "bytes": 1643524,
+   "sha256": "88d0195904fbaf915fda45633ebeace8589f4c30332276e353d400305b88cac0",
+   "rows": 26680,
+   "columns": [
+    "example_id",
+    "dataset_name",
+    "model_name",
+    "split",
+    "source",
+    "layer_index",
+    "token_position",
+    "label"
+   ],
+   "levels": {
+    "dataset_name": [
+     "halueval"
+    ],
+    "model_name": [
+     "qwen2.5-1.5b"
+    ],
+    "label": [
+     "0",
+     "1"
+    ],
+    "split": [
+     "test",
+     "train",
+     "val"
+    ],
+    "source": [
+     "teacher_forced"
+    ]
+   },
+   "archive_crc32": "4a032c0f"
+  },
+  {
+   "path": "Tanu Singh/week3_person3_final_outputs-20261011T185425Z-1-001/week3_person3_final_outputs/probe_layer_results.csv",
+   "bytes": 502,
+   "sha256": "95036b861ed474758708a1bff2b7bb5cef6d16b03193f791bc8d9e6b59a54b40",
+   "rows": 8,
+   "columns": [
+    "layer",
+    "val_auroc",
+    "test_auroc",
+    "test_accuracy"
+   ],
+   "levels": {
+    "layer": [
+     "0",
+     "12",
+     "16",
+     "20",
+     "24",
+     "28",
+     "4",
+     "8"
+    ]
+   },
+   "archive_crc32": "c5ad708c"
+  },
+  {
+   "path": "Tanu Singh/week3_person3_final_outputs-20261011T185425Z-1-001/week3_person3_final_outputs/probe_summary.json",
+   "bytes": 954,
+   "sha256": "1e64a0afbfffa8a528d66c055d7de3b941537416da87ea22244f68aeb2b5a9cc",
+   "top_level_keys": [
+    "best_layer_selected_on_validation",
+    "validation_auroc",
+    "test_auroc",
+    "test_accuracy",
+    "test_confusion_matrix",
+    "test_classification_report"
+   ],
+   "archive_crc32": "e36a3be5"
+  },
+  {
+   "path": "Team Work Log.xlsx",
+   "bytes": 90332,
+   "sha256": "fa1263627a1616a8a2b85ef7b23c254fc8d2c14dcb30b4f6bc39f4f7f420677c",
+   "sheets": [
+    {
+     "name": "Work Log",
+     "populated_rows": 66,
+     "columns": null
+    },
+    {
+     "name": "Glossary",
+     "populated_rows": 21,
+     "columns": null
+    },
+    {
+     "name": "Usage Guide",
+     "populated_rows": 29,
+     "columns": null
+    }
+   ],
+   "archive_crc32": "ba444889"
+  }
+ ]
+}

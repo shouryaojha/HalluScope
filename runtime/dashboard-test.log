@@ -1,0 +1,5 @@
+2026-12-04 11:48:09.961 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+Untrained dashboard shows no scores and disables generation.
+2026-12-04 11:48:11.110 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+`torch_dtype` is deprecated! Use `dtype` instead!
+Live dashboard generated 5 answer tokens. Measured prefixes [1, 2, 4] across 28 layers. End reason: token_budget.

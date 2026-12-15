@@ -1,0 +1,20 @@
+{
+  "question": "Why does the Moon have phases?",
+  "checkpoints": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "teacher_forced_selected_scores": [
+    0.6017963913597181,
+    0.521661715752942,
+    0.7425713749949826,
+    0.5137855079840317,
+    0.5164874463196599
+  ],
+  "max_final_layer_score_difference": 0.001507383898985748,
+  "max_selected_score_difference": 0.0008990231967311857,
+  "dtype": "bfloat16"
+}

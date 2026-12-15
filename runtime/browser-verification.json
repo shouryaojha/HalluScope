@@ -1,0 +1,270 @@
+{
+  "answer": " The Moon has phases because it is tidally locked to Earth, meaning that it",
+  "status": "TOKEN LIMIT REACHED · 16 ANSWER TOKENS · CPU",
+  "summary": "Final estimated risk\n0.517\nAnswer tokens scored\n16\nSelected layer\n4 / 28",
+  "layers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+  ],
+  "scores": [
+    0.6271226074553241,
+    0.637455871889828,
+    0.654134636554369,
+    0.5165269061672365,
+    0.7499448177188451,
+    0.6183356252027158,
+    0.6813447805060465,
+    0.54778998431898,
+    0.6071641008675217,
+    0.8047519939919214,
+    0.8591694768691348,
+    0.6321850908147288,
+    0.8643773528827727,
+    0.8435381049392284,
+    0.8554747653147919,
+    0.6474173974353296,
+    0.8728052052718973,
+    0.8960794526934363,
+    0.859057759659161,
+    0.6524869227830502,
+    0.8350117126933269,
+    0.8678766027799252,
+    0.8333279219458642,
+    0.5105033195069922,
+    0.8271762170349616,
+    0.7215645230157818,
+    0.6767471504056599,
+    0.5592206438040477
+  ],
+  "checkpoints": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "headline_scores": [
+    0.6018838267650513,
+    0.5217529130766434,
+    0.7434703981917138,
+    0.5137618148348198,
+    0.5165269061672365
+  ],
+  "heatmap_layers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+  ],
+  "heatmap_prefixes": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "heatmap_final_column": [
+    0.6271226074553241,
+    0.637455871889828,
+    0.654134636554369,
+    0.5165269061672365,
+    0.7499448177188451,
+    0.6183356252027158,
+    0.6813447805060465,
+    0.54778998431898,
+    0.6071641008675217,
+    0.8047519939919214,
+    0.8591694768691348,
+    0.6321850908147288,
+    0.8643773528827727,
+    0.8435381049392284,
+    0.8554747653147919,
+    0.6474173974353296,
+    0.8728052052718973,
+    0.8960794526934363,
+    0.859057759659161,
+    0.6524869227830502,
+    0.8350117126933269,
+    0.8678766027799252,
+    0.8333279219458642,
+    0.5105033195069922,
+    0.8271762170349616,
+    0.7215645230157818,
+    0.6767471504056599,
+    0.5592206438040477
+  ],
+  "browser_updates": [
+    {
+      "status": "GENERATING · 0 ANSWER TOKENS",
+      "heatmap_columns": 0
+    },
+    {
+      "status": "GENERATING · 1 ANSWER TOKEN · CPU",
+      "heatmap_columns": 0
+    },
+    {
+      "status": "GENERATING · 1 ANSWER TOKEN · CPU",
+      "result": "Latest estimated risk\n0.602\nAnswer tokens scored\n1\nSelected layer\n20 / 28",
+      "heatmap_columns": 0
+    },
+    {
+      "status": "GENERATING · 2 ANSWER TOKENS · CPU",
+      "result": "Latest estimated risk\n0.602\nAnswer tokens scored\n1\nSelected layer\n20 / 28",
+      "heatmap_columns": 0
+    },
+    {
+      "status": "GENERATING · 4 ANSWER TOKENS · CPU",
+      "result": "Latest estimated risk\n0.743\nAnswer tokens scored\n4\nSelected layer\n27 / 28",
+      "heatmap_columns": 0
+    },
+    {
+      "status": "GENERATING · 4 ANSWER TOKENS · CPU",
+      "result": "Latest estimated risk\n0.743\nAnswer tokens scored\n4\nSelected layer\n27 / 28",
+      "heatmap_columns": 3
+    },
+    {
+      "status": "GENERATING · 5 ANSWER TOKENS · CPU",
+      "result": "Latest estimated risk\n0.743\nAnswer tokens scored\n4\nSelected layer\n27 / 28",
+      "heatmap_columns": 3
+    },
+    {
+      "status": "GENERATING · 6 ANSWER TOKENS · CPU",
+      "result": "Latest estimated risk\n0.743\nAnswer tokens scored\n4\nSelected layer\n27 / 28",
+      "heatmap_columns": 3
+    },
+    {
+      "status": "GENERATING · 7 ANSWER TOKENS · CPU",
+      "result": "Latest estimated risk\n0.743\nAnswer tokens scored\n4\nSelected layer\n27 / 28",
+      "heatmap_columns": 3
+    },
+    {
+      "status": "GENERATING · 8 ANSWER TOKENS · CPU",
+      "result": "Latest estimated risk\n0.743\nAnswer tokens scored\n4\nSelected layer\n27 / 28",
+      "heatmap_columns": 3
+    },
+    {
+      "status": "GENERATING · 8 ANSWER TOKENS · CPU",
+      "result": "Latest estimated risk\n0.514\nAnswer tokens scored\n8\nSelected layer\n4 / 28",
+      "heatmap_columns": 3
+    },
+    {
+      "status": "GENERATING · 8 ANSWER TOKENS · CPU",
+      "result": "Latest estimated risk\n0.514\nAnswer tokens scored\n8\nSelected layer\n4 / 28",
+      "heatmap_columns": 0
+    },
+    {
+      "status": "GENERATING · 8 ANSWER TOKENS · CPU",
+      "result": "Latest estimated risk\n0.514\nAnswer tokens scored\n8\nSelected layer\n4 / 28",
+      "heatmap_columns": 4
+    },
+    {
+      "status": "GENERATING · 9 ANSWER TOKENS · CPU",
+      "result": "Latest estimated risk\n0.514\nAnswer tokens scored\n8\nSelected layer\n4 / 28",
+      "heatmap_columns": 4
+    },
+    {
+      "status": "GENERATING · 10 ANSWER TOKENS · CPU",
+      "result": "Latest estimated risk\n0.514\nAnswer tokens scored\n8\nSelected layer\n4 / 28",
+      "heatmap_columns": 4
+    },
+    {
+      "status": "GENERATING · 11 ANSWER TOKENS · CPU",
+      "result": "Latest estimated risk\n0.514\nAnswer tokens scored\n8\nSelected layer\n4 / 28",
+      "heatmap_columns": 4
+    },
+    {
+      "status": "GENERATING · 12 ANSWER TOKENS · CPU",
+      "result": "Latest estimated risk\n0.514\nAnswer tokens scored\n8\nSelected layer\n4 / 28",
+      "heatmap_columns": 4
+    },
+    {
+      "status": "GENERATING · 13 ANSWER TOKENS · CPU",
+      "result": "Latest estimated risk\n0.514\nAnswer tokens scored\n8\nSelected layer\n4 / 28",
+      "heatmap_columns": 4
+    },
+    {
+      "status": "GENERATING · 14 ANSWER TOKENS · CPU",
+      "result": "Latest estimated risk\n0.514\nAnswer tokens scored\n8\nSelected layer\n4 / 28",
+      "heatmap_columns": 4
+    },
+    {
+      "status": "GENERATING · 15 ANSWER TOKENS · CPU",
+      "result": "Latest estimated risk\n0.514\nAnswer tokens scored\n8\nSelected layer\n4 / 28",
+      "heatmap_columns": 4
+    },
+    {
+      "status": "GENERATING · 16 ANSWER TOKENS · CPU",
+      "result": "Latest estimated risk\n0.514\nAnswer tokens scored\n8\nSelected layer\n4 / 28",
+      "heatmap_columns": 4
+    },
+    {
+      "status": "GENERATING · 16 ANSWER TOKENS · CPU",
+      "result": "Latest estimated risk\n0.517\nAnswer tokens scored\n16\nSelected layer\n4 / 28",
+      "heatmap_columns": 4
+    },
+    {
+      "status": "TOKEN LIMIT REACHED · 16 ANSWER TOKENS · CPU",
+      "result": "Final estimated risk\n0.517\nAnswer tokens scored\n16\nSelected layer\n4 / 28",
+      "heatmap_columns": 0
+    },
+    {
+      "status": "TOKEN LIMIT REACHED · 16 ANSWER TOKENS · CPU",
+      "result": "Final estimated risk\n0.517\nAnswer tokens scored\n16\nSelected layer\n4 / 28",
+      "heatmap_columns": 5
+    }
+  ],
+  "question": "Why does the Moon have phases?",
+  "url": "http://127.0.0.1:8517/halluscope/",
+  "elapsed_seconds": 37.791,
+  "page_errors": []
+}
