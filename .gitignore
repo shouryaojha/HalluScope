@@ -13,9 +13,9 @@ runtime/*
 !runtime/dashboard-test.log
 !runtime/upgrade-test.log
 share/
+streamlit.tar
 .vercel/
-.env
-.env.*
+.env*
 .streamlit/secrets.toml
 node_modules/
 *.pyc

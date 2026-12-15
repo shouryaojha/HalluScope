@@ -2,6 +2,29 @@
 
 HalluScope streams a real answer from the **Qwen2.5-1.5B base model** and measures the evidence for hallucination in its hidden states before generation ends. The dashboard shows all 28 transformer layers, the estimate from a validation-selected layer, and the observed prefix history. The probes learn from labeled English HaluEval answers.
 
+## Open the hosted demo
+
+Visit [HalluScope on Vercel](https://halluscope.vercel.app) and click **Open live demo**. Enter a question under **Live detection** or edit the two texts under **Compare answers**. The first generation loads the checkpoint into memory. Anyone with the site link can start the shared demo. Share the main URL because the underlying Streamlit session address can change.
+
+The main page also provides a replay of a verified 16-token run, the recorded Paris/Lyon comparison and held-out measurements. These work independently of the live session. Drag the slider to inspect the last measured prefix at any token. To rebuild the recording on the original CPU setup, run `python export_web.py` with the project environment active. The exporter checks its output against the browser records before writing `web/results.json`.
+
+The Vercel function uses project authentication to resume one named **halluscope-live** Sandbox and start Streamlit on port 8501. The sandbox has four CPU cores and 8 GB of RAM. A session lasts up to 45 minutes and shares the project's free usage quota. After a session ends, reopen the main URL and click **Open live demo** again. Bring the Windows copy to a presentation in case the cloud quota runs out. [Vercel Sandbox limits](https://vercel.com/docs/sandbox/pricing)
+
+### Updating the hosted app
+
+The website deploys from `web/` and `api/` with the Node dependencies in the repository root. The Python app runs from a separate persistent filesystem. To refresh the live code after a Python or probe change, use the signed-in Vercel CLI from the HalluScope folder with the intended commit checked out. Run this between demos because the last command stops the current session and saves its filesystem.
+
+```powershell
+git archive --format=tar --output=streamlit.tar HEAD -- .streamlit/config.toml app.py engine.py probes.py prepare_model.py heatmap.py comparison_panel.py artifacts/probes.npz requirements.txt
+vercel sandbox copy --project halluscope streamlit.tar halluscope-live:/vercel/streamlit.tar
+vercel sandbox exec --project halluscope halluscope-live -- tar -xf /vercel/streamlit.tar -C /vercel
+vercel sandbox exec --project halluscope halluscope-live -- uv pip install --python /vercel/venv/bin/python --no-cache -r /vercel/requirements.txt
+vercel sandbox exec --project halluscope halluscope-live -- /vercel/venv/bin/python /vercel/prepare_model.py
+vercel sandbox stop --project halluscope halluscope-live
+```
+
+For a replacement sandbox, first create a persistent sandbox named `halluscope-live` with port 8501 published, 4 vCPUs, a 45-minute timeout and one retained snapshot. In the default image, run `uv venv --python 3.12 /vercel/venv` and `uv pip install --python /vercel/venv/bin/python --index-url https://download.pytorch.org/whl/cpu torch==2.9.1+cpu` before the update steps. The pinned checkpoint is downloaded and verified inside the sandbox.
+
 ## Run the Windows demo
 
 Double-click **Launch HalluScope.cmd**. A console shows setup progress and opens the local dashboard in your browser. Keep the console open during the presentation. Press Ctrl+C there to stop the server. The usual address is [the local dashboard](http://127.0.0.1:8517/halluscope/).

@@ -1,0 +1,8 @@
+*
+!web
+!web/**
+!api
+!api/**
+!package.json
+!package-lock.json
+!vercel.json

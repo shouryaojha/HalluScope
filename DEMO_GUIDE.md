@@ -1,5 +1,7 @@
 # End-semester demonstration
 
+**Online presentation.** Share [halluscope.vercel.app](https://halluscope.vercel.app). Click **Open live demo** to start the interactive Streamlit session. Use the main link again if the 45-minute cloud session ends. The main page also lets you replay the recorded Moon answer, compare the recorded Paris/Lyon answers and explain the held-out results without starting the model.
+
 Allow about five minutes for the presentation. Run the launcher once before class so the weights and trained probes are already on disk. Keep the laptop plugged in. In the dashboard, submitting a question once loads the checkpoint, so later questions avoid that startup delay.
 
 ## 1. Pose the research question · 30 seconds
